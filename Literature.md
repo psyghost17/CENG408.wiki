@@ -21,19 +21,19 @@ Advisor:<i>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</i>
 ***
 
 <h2>Table of Content</h2>
-Abstract<br>
-1. Introduction<br>
+<b>Abstract</b><br>
+<b>1. Introduction</b><br>
 &nbsp;&nbsp;&nbsp;1.1. Problem Statement<br>
 &nbsp;&nbsp;&nbsp;1.2. Solution Statement<br>
-2. Literature Review<br>
+<b>2. Literature Review</b><br>
 &nbsp;&nbsp;&nbsp;2.1. Assignment Problem<br>
 &nbsp;&nbsp;&nbsp;2.2. Moodle base Learning Management System<br>
 &nbsp;&nbsp;&nbsp;2.3. Maximal Matching Problem<br>
 &nbsp;&nbsp;&nbsp;2.4. Stable Marriage Problem<br>
-3. Solution<br>
+<b>3. Solution</b><br>
 &nbsp;&nbsp;3.1. Conceptive Solution<br>
 &nbsp;&nbsp;3.2. Platforms to be Used<br>
-4. References<br>
+<b>4. References</b><br>
 
 ***
 
