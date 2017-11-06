@@ -20,20 +20,99 @@ Advisor:<i>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</i>
 
 ***
 
-<h2>Table of Content</h2>
-<b>Abstract</b><br>
-<b>1. Introduction</b><br>
-&nbsp;&nbsp;&nbsp;1.1. Problem Statement<br>
-&nbsp;&nbsp;&nbsp;1.2. Solution Statement<br>
-<b>2. Literature Review</b><br>
-&nbsp;&nbsp;&nbsp;2.1. Assignment Problem<br>
-&nbsp;&nbsp;&nbsp;2.2. Moodle base Learning Management System<br>
-&nbsp;&nbsp;&nbsp;2.3. Maximal Matching Problem<br>
-&nbsp;&nbsp;&nbsp;2.4. Stable Marriage Problem<br>
-<b>3. Solution</b><br>
-&nbsp;&nbsp;3.1. Conceptive Solution<br>
-&nbsp;&nbsp;3.2. Platforms to be Used<br>
-<b>4. References</b><br>
+<p>
+    <strong>Table of Content</strong>
+</p>
+
+    
+<p>
+    <strong>
+        Abstract..................................................................................................................................................
+        3
+    </strong>
+</p>
+<p>
+    <strong>
+        1.
+        Introduction.......................................................................................................................................
+        4
+    </strong>
+</p>
+<p>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1. Problem
+    Statement..............................................................................................................................
+    4
+</p>
+<p>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2. Solution
+    Statement..............................................................................................................................
+    4
+</p>
+<p>
+    <strong>
+        2. Literature
+        Review..............................................................................................................................
+        5
+    </strong>
+</p>
+<p>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1. Assignment
+    Problem............................................................................................................................
+    5
+</p>
+<p>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2. Moodle base Learning Management
+    System............................................................................
+    5
+</p>
+<p>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.3. Maximal Matching
+    Problem.............................................................................................................
+    5
+</p>
+<p>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.4. Stable Marriage
+    Problem..................................................................................................................
+    6
+</p>
+<p>
+    <strong>
+        3.
+        Solution..............................................................................................................................................
+        7
+    </strong>
+</p>
+<p>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1. Conceptive
+    Solution............................................................................................................................
+    7
+</p>
+<p>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2. Platforms to be
+    Used..........................................................................................................................
+    8
+</p>
+<p>
+    <strong>
+        4.
+        References..........................................................................................................................................
+        9
+    </strong>
+</p>
+<p>
+    <strong></strong>
+</p>
+<p>
+    <strong></strong>
+</p>
+<p>
+    List of Figures
+</p>
+<p>
+    Figures 1: Conceptive
+    Solution.......................................................................................................................
+    7
+</p>
 
 ***
 
@@ -90,3 +169,167 @@ In the case of stable marriage problem exponential number can be solution. Using
 
 ***
 
+<p>
+    <strong>3. </strong>
+    <strong>Solution</strong>
+</p>
+<p>
+    <strong>&nbsp;&nbsp;3.1. </strong>
+    <strong>Conceptive Solution</strong>
+</p>
+<p>
+    <strong>
+            <p align="center"><img src="http://i64.tinypic.com/r77vyr.jpg" border="0" alt="Figure 1"></a></p>
+    </strong>
+</p>
+<p align="center">
+    <i>Figure 1: Conceptive Solution</i>
+</p>
+<p>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As in figure 1, Internship Management System has three parts that are user,
+    system administrator and company administrator. The system administrator is
+    responsible for add and remove company. Company administrator is
+    responsible for check interview and send feedback to user. Users have some
+    features that are, search company, select company and interview which is
+    defined in the Software Requirement Specifications (SRS) as well as the all
+    functional requirements.
+</p>
+
+***
+
+<p>
+    <strong>&nbsp;&nbsp;3.2. </strong>
+    <strong>Platforms Will be Used</strong>
+</p>
+<p>
+    <strong> </strong>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I used one platform for Internship Management System project. Web
+    application platform for users and admins. For this reason, several
+    platforms will used in the development process.
+</p>
+<p>
+    For the web application system, I will use platforms such as:
+</p>
+<ul type="disc">
+    <li>
+        <strong>HTML5 (Hyper Text Markup Language): </strong>
+        Fifth version of the HTML markup standard from the Internet’s core
+        technologies.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>JavaScript: </strong>
+        A dynamic programming language that is commonly used in the web
+        browsers.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>PHP (Hypertext Preprocessor): </strong>
+        Web-based, server-side, widely used, general purpose scripting and
+        programming language embedded in HTML.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>phpMyAdmin: </strong>
+        An open source tool written in PHP. Its primary use is to manage MySQL
+        database over the internet.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>MySQL: </strong>
+        A multi-threaded, multi-user, fast and robust database management
+        system that is installed on more than six million systems.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>SQL (Structured Query Language): </strong>
+        A database management system used to manage and design data.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>Database Management System: </strong>
+        A system and software designed to define, create, use, and modify
+        databases and to meet all operational requirements related to database
+        systems.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>CSS (Cascading Style Sheets): </strong>
+        In addition to HTML, a web technology that offers extra possibilities
+        in the field of text and formatting.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>JQuery: </strong>
+        A cross-platform JavaScript library or a different JavaScript web
+        development framework.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>Adobe Dreamweaver CC: </strong>
+        A web page development tool. Especially with the coloring of codes, the
+        user is very helpful in terms of self-development.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>Notepad++: </strong>
+        An open-source code editor distributed with C++ with pure Win32 API and
+        GPL developed with STL.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>Web Services: </strong>
+        The client computer interprets the request sent by computer and
+        optionally transmits the information that the client has in the
+        structure.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>Wamp Server: </strong>
+        An integrated system software that combines MySQL, PHP installation and
+        Apache HTTP Server.
+    </li>
+</ul>
+<ul type="disc">
+    <li>
+        <strong>Apache HTTP Server: </strong>
+        An open source and free web server program.
+    </li>
+</ul>
+
+
+***
+
+<p>
+    <strong>References</strong>
+</p>
+<p>
+[1] Burkard, R. E., &amp; Çela, E. (1998). <em>Linear assignment problems and extensions</em>. Graz: Universität
+    Graz/Technische Universität Graz. SFB F003 - Optimierung und Kontrolle.
+</p>
+<p>
+    [2] Kakasevski, G., Mihajlov, M., Arsenovski, S., Chungurski, S., (2008).
+Evaluating usability in learning management system moodle.  <em>Information Technology Interfaces.</em>
+</p>
+<p>
+    [3] Manne, F., Mjelde, M., Pilard, L. and Tixeuil, S. (2009). A new
+self-stabilizing maximal matching algorithm.    <em>Theoretical Computer Science</em>, 410(14), pp.1336-1345.
+</p>
+<p>
+[4] Scott, S. (2005).   <em>A study of stable marriage problems with ties</em>.<em></em>
+</p>
+<p>
+[5] Irving, W, R., (1990). Stable marriage and indifference.    <em>Discrete Applied Mathematics, </em>pp.261-272.
+</p>
