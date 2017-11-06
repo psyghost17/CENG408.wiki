@@ -106,7 +106,7 @@ Advisor:<i>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</i>
     <strong></strong>
 </p>
 <p>
-    List of Figures
+    <strong>List of Figures</strong>
 </p>
 <p>
     Figures 1: Conceptive
