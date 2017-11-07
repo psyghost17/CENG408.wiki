@@ -86,6 +86,9 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
+
+***
+
 <p>
     <strong>Table of Contents</strong>
 </p>
@@ -799,6 +802,9 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong></strong>
 </p>
+
+***
+
 <p>
     &nbsp;&nbsp;Use Case: Interview
 </p>
@@ -890,6 +896,9 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong></strong>
 </p>
+
+***
+
 <p>
     <strong>&nbsp;&nbsp;2.2.2 </strong>
     <strong>System Admin Use Case</strong>
@@ -1553,6 +1562,9 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
+
+***
+
 <p>
     <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.1.3. Fill the Information</strong>
 </p>
@@ -2203,6 +2215,9 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
+
+***
+
 <p>
     <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.2.1. Remove Company</strong>
 </p>
@@ -2483,6 +2498,9 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
+
+***
+
 <p>
     <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.3.2. Send Feedback</strong>
 </p>
@@ -2838,6 +2856,9 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
+
+***
+
 <p>
     <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.2.3. Company Database Entity</strong>
 </p>
@@ -3154,6 +3175,9 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
+
+***
+
 <p>
     <strong>&nbsp;&nbsp;3. References</strong>
 </p>
