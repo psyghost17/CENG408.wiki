@@ -61,9 +61,9 @@
 </p>
 
 </p>
+
 ***
 
-    <strong></strong>
 </p>
 <p>
     <strong></strong>
