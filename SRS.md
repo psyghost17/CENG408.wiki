@@ -320,8 +320,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
+
+***
+
 <p>
-    <strong>1.3. </strong>
+    <strong>&nbsp;&nbsp;1.3. </strong>
     <strong>Definitions</strong>
 </p>
 <p align="center">
@@ -413,7 +416,7 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
     <strong> </strong>
 </p>
 <p>
-    <strong>1.4. </strong>
+    <strong>&nbsp;&nbsp;1.4. </strong>
     <strong>Overview of the Document</strong>
     <strong></strong>
 </p>
