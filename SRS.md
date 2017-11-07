@@ -81,8 +81,6 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
     <strong></strong>
 </p>
 
-***
-
 <strong>
     <br clear="all"/>
 </strong>
