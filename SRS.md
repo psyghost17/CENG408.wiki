@@ -80,6 +80,9 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong></strong>
 </p>
+
+***
+
 <strong>
     <br clear="all"/>
 </strong>
@@ -245,6 +248,9 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
+
+***
+
 <strong>
     <br clear="all"/>
 </strong>
