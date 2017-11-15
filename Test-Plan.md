@@ -279,7 +279,7 @@
         </tbody>
     </table>
     <h2>
-        <a name="_Toc442966173">1.1 Overview</a>
+        <a name="_Toc442966173">1.2 Overview</a>
     </h2>
     <p>
         The use case of Internship Management System users namely participant,
@@ -287,14 +287,14 @@
         determined in SRS document will be tested.
     </p>
     <h2>
-        <a name="_Toc442966174">1.1 Scope</a>
+        <a name="_Toc442966174">1.3 Scope</a>
     </h2>
     <p>
         This document includes the test plan of use cases, test design
         specifications and test cases correspond to test plan.
     </p>
     <h2>
-        <a name="_Toc442966175">1.1 Terminology</a>
+        <a name="_Toc442966175">1.4 Terminology</a>
     </h2>
     <table border="1" cellspacing="0" cellpadding="0">
         <thead>
@@ -364,7 +364,7 @@
         Design Specification added at the end of this document.
     </p>
     <h2>
-        <a name="_Toc442966177">1.1 User Interface (UI)</a>
+        <a name="_Toc442966177">2.1 User Interface (UI)</a>
         <em> </em>
     </h2>
     <p>
@@ -384,7 +384,7 @@
         document.
     </p>
     <h2>
-        <a name="_Toc442966178">1.1 Company Administrator Interface (CAI)</a>
+        <a name="_Toc442966178">2.2 Company Administrator Interface (CAI)</a>
     </h2>
     <p>
         This part includes test cases and test plan of Company Administrator
@@ -393,7 +393,7 @@
         testing of these requirements will also occur in this document.
     </p>
     <h2>
-        1.1 System Administrator Interface (SAI)
+        2.3 System Administrator Interface (SAI)
     </h2>
     <p>
         This part includes test cases and test plan of System Administrator
@@ -407,7 +407,7 @@
     </h1>
     <h2>
         <a name="_Toc442966181"></a>
-        <a name="_Toc262223609">1.1 Exit Criteria</a>
+        <a name="_Toc262223609">3.1 Exit Criteria</a>
     </h2>
     <ul>
         <li>
