@@ -21,7 +21,7 @@
     <strong>Software Design Description</strong>
 </p>
 <p align="center">
-    <strong>v1.2</strong>
+    <strong>v1.4</strong>
 </p>
 <p align="center">
     <strong> </strong>
@@ -57,7 +57,7 @@
     <em>201111047</em>
 </p>
 <p align="center">
-    Advisor: <em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em><em></em>
+    Advisor: <em>Assoc. Prof. Reza ZARE HASSANPOUR</em><em></em>
 </p>
 
 </p>
@@ -67,9 +67,7 @@
 <p>
     <strong></strong>
 </p>
-<p>
-    <strong></strong>
-</p>
+
 <strong>
     <br clear="all"/>
 </strong>
@@ -239,6 +237,8 @@
     23
 </p>
 
+<p><strong>2</strong></p>
+
 ***
 
 <p>
@@ -329,6 +329,8 @@
     65
 </strong>
 </p>
+
+<p><strong>3</strong></p>
 
 ***
 
@@ -439,6 +441,7 @@
     Figure 25: Company Administrator Check/Feedback Interface..................................................................................................................
     38
 </p>
+<p><strong>4</strong></p>
 
 ***
 
@@ -585,6 +588,8 @@
 <p>
     <strong> </strong>
 </p>
+
+<p><strong>5</strong></p>
 
 ***
 
@@ -863,53 +868,9 @@
 </table>
 </p>
 
-***
+<p><strong>6</strong></p>
 
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
+***
 
 <p>
     <strong>&nbsp;&nbsp;&nbsp;2.1.2 Dashboard Page</strong>
@@ -1298,6 +1259,8 @@
     </tbody>
 </table>
 </p>
+
+<p><strong>7</strong></p>
 
 ***
 
@@ -1767,41 +1730,10 @@
 </table>
 </p>
 
+<p><strong>8</strong></p>
+
 ***
 
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
 <p>
     <strong>&nbsp;&nbsp;2.1.5 Main Page</strong>
 </p>
@@ -2296,6 +2228,8 @@
     <strong> </strong>
 </p>
 
+<p><strong>9</strong></p>
+
 ***
 
 <p>
@@ -2773,27 +2707,8 @@
     </tbody>
 </table>
 </p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
+
+<p><strong>10</strong></p>
 
 ***
 
@@ -3155,60 +3070,8 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 </p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
+
+<p><strong>11</strong></p>
 
 ***
 
@@ -3740,18 +3603,11 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 </p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
+
+<p><strong>12</strong></p>
+
+***
+
 <p>
     <strong>&nbsp;&nbsp;&nbsp;3.1.6. Companies Table</strong>
 </p>
@@ -4107,9 +3963,11 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
+<p><strong>13</strong></p>
+
 ***
 <p>
-    <strong>1.1. </strong>
+    <strong>3.2. </strong>
     <strong>Database Diagram</strong>
 </p>
 <p>
@@ -4137,6 +3995,8 @@ The company administrator sends feedback to user.                    <strong></s
     <i>Figure 1: Database Diagram</i>
     </p>
 </p>
+
+<p><strong>14</strong></p>
 
 ***
 
@@ -4184,6 +4044,8 @@ The company administrator sends feedback to user.                    <strong></s
     application interface. Than system admin logins to the platform.
 </p>
 
+<p><strong>15</strong></p>
+
 ***
 
 <p>
@@ -4218,6 +4080,8 @@ The company administrator sends feedback to user.                    <strong></s
     Information added by database system. New company created and added in
     company list.
 </p>
+
+<p><strong>16</strong></p>
 
 ***
 
@@ -4254,6 +4118,8 @@ The company administrator sends feedback to user.                    <strong></s
     database system. Selected company marks as removed and removed from list.
 </p>
 
+<p><strong>17</strong></p>
+
 ***
 
 <p>
@@ -4289,7 +4155,9 @@ The company administrator sends feedback to user.                    <strong></s
     platform.
 </p>
 
-<!--- Execute here -->
+<p><strong>18</strong></p>
+
+***
 
 <p>
     <strong>&nbsp;4.5. </strong>
@@ -4311,8 +4179,6 @@ The company administrator sends feedback to user.                    <strong></s
     <strong></strong>
 </p>
 
-***
-
 <p>
     <strong> </strong>
 </p>
@@ -4325,6 +4191,11 @@ The company administrator sends feedback to user.                    <strong></s
     information in database system, returns to web application. Than the user
     login to web application.
 </p>
+
+<p><strong>19</strong></p>
+
+***
+
 <p>
     <strong>&nbsp;4.6. </strong>
     <strong> Fill the Information</strong>
@@ -4356,6 +4227,8 @@ The company administrator sends feedback to user.                    <strong></s
     with confirmed verification.
 </p>
 </p>
+
+<p><strong>20</strong></p>
 
 ***
 
@@ -4391,6 +4264,8 @@ The company administrator sends feedback to user.                    <strong></s
     application. Than system, shows matched company on page.
 </p>
 
+<p><strong>21</strong></p>
+
 ***
 
 <p>
@@ -4424,6 +4299,8 @@ The company administrator sends feedback to user.                    <strong></s
     then, database company information returns to user interface. Finally,
     shows company information on user interface.
 </p>
+
+<p><strong>22</strong></p>
 
 ***
 
@@ -4460,6 +4337,8 @@ The company administrator sends feedback to user.                    <strong></s
     database system. After all this time, shows success message to user
     interface.
 </p>
+
+<p><strong>23</strong></p>
 
 ***
 
@@ -4500,6 +4379,8 @@ The company administrator sends feedback to user.                    <strong></s
     shows success message in company administrator interface.
 </p>
 
+<p><strong>24</strong></p>
+
 ***
 
 <p>
@@ -4535,6 +4416,8 @@ The company administrator sends feedback to user.                    <strong></s
     interface.
 </p>
 
+<p><strong>25</strong></p>
+
 ***
 
 <p>
@@ -4558,8 +4441,6 @@ The company administrator sends feedback to user.                    <strong></s
     interview reports, check interview reports, evaluate interview reports and
     send feedback to user.
 </p>
-
-***
 
 <p>
     <strong>&nbsp;5.2. </strong>
@@ -4598,6 +4479,8 @@ The company administrator sends feedback to user.                    <strong></s
     credential than redirects to Admin Dashboard Interface.
 </p>
 
+<p><strong>26</strong></p>
+
 ***
 
 <p>
@@ -4630,6 +4513,8 @@ The company administrator sends feedback to user.                    <strong></s
     complete company section like add, remove, edit Company’s information.
     Administrator can view the user’s applications for each company.
 </p>
+
+<p><strong>27</strong></p>
 
 ***
 
@@ -4664,6 +4549,8 @@ The company administrator sends feedback to user.                    <strong></s
     city, phone number, uploads company’s logo, and clicks to the “Submit”
     button. After submits the system sends information to database system.
 </p>
+
+<p><strong>28</strong></p>
 
 ***
 
@@ -4700,6 +4587,8 @@ The company administrator sends feedback to user.                    <strong></s
     and removed from list.
 </p>
 
+<p><strong>29</strong></p>
+
 ***
 
 <p>
@@ -4731,6 +4620,8 @@ The company administrator sends feedback to user.                    <strong></s
     Login interface.
 </p>
 
+<p><strong>30</strong></p>
+
 ***
 
 <p>
@@ -4760,6 +4651,8 @@ The company administrator sends feedback to user.                    <strong></s
     After redirects to User Profile interface. If user do not have an account,
     can click “Sign Up” button and redirects Register interface.
 </p>
+
+<p><strong>31</strong></p>
 
 ***
 
@@ -4797,6 +4690,8 @@ The company administrator sends feedback to user.                    <strong></s
     company before.
 </p>
 
+<p><strong>32</strong></p>
+
 ***
 
 <p>
@@ -4829,6 +4724,8 @@ The company administrator sends feedback to user.                    <strong></s
     search with keywords for company or select category for company, view
     company information.
 </p>
+
+<p><strong>33</strong></p>
 
 ***
 
@@ -4866,6 +4763,8 @@ The company administrator sends feedback to user.                    <strong></s
     to company information.
 </p>
 
+<p><strong>34</strong></p>
+
 ***
 
 <p>
@@ -4900,6 +4799,8 @@ The company administrator sends feedback to user.                    <strong></s
     clicks the Apply button for interview than redirects to sets interview for
     the user.
 </p>
+
+<p><strong>35</strong></p>
 
 ***
 
@@ -4936,6 +4837,8 @@ The company administrator sends feedback to user.                    <strong></s
     dashboard.
 </p>
 
+<p><strong>36</strong></p>
+
 ***
 
 <p>
@@ -4969,6 +4872,8 @@ The company administrator sends feedback to user.                    <strong></s
     the user’s interview report, can review and evaluate the interview reports
     and can approve the user’s report and send message to any user.
 </p>
+
+<p><strong>37</strong></p>
 
 ***
 
@@ -5005,6 +4910,8 @@ The company administrator sends feedback to user.                    <strong></s
     feedback to user and the system sends a notification about pending approval
     to user profile interface.
 </p>
+
+<p><strong>38</strong></p>
 
 ***
 
@@ -5130,8 +5037,6 @@ The company administrator sends feedback to user.                    <strong></s
     </table>
     <h1>
     </h1>
-
-***
 <p>
     <h2>
         <a name="_Ref68518464">6.2 FEATURES TO BE TESTED</a>
@@ -5161,6 +5066,11 @@ The company administrator sends feedback to user.                    <strong></s
         or coding. Testing of the stated requirements will occur in this
         document.
     </p>
+
+<p><strong>39</strong></p>
+
+***
+
     <h2>
         <a name="_Toc442966178">6.2.2 Company Administrator Interface (CAI)</a>
     </h2>
@@ -5198,7 +5108,7 @@ The company administrator sends feedback to user.                    <strong></s
             All High and Medium Priority test cases passed
         </li>
     </ul>
-    <!---<h1>
+    <h1>
         <a name="_Toc442966182">4. REFERENCES</a>
     </h1>
     <p>
@@ -5207,12 +5117,14 @@ The company administrator sends feedback to user.                    <strong></s
     <p>
         <a name="_Ref67983807">[2] P201623 _SDD_V1.1, May 7, 20</a>
         17
-    </p>-->
+    </p>
 </div>
 </p>
 <strong>
     <br clear="all"/>
 </strong>
+
+<p><strong>40</strong></p>
 
 ***
 
@@ -5277,6 +5189,8 @@ The company administrator sends feedback to user.                    <strong></s
     The participant can confirm after company administrator’s internship
     confirmation for company.
 </p>
+
+<p><strong>41</strong></p>
 
 ***
 
@@ -5499,6 +5413,11 @@ The company administrator sends feedback to user.                    <strong></s
         </tr>
     </tbody>
 </table>
+
+<p><strong>42</strong></p>
+
+***
+
 <table border="1" cellspacing="0" cellpadding="0">
     <tbody>
         <tr>
@@ -5788,6 +5707,8 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
+<p><strong>43</strong></p>
+
 ***
 
 <h2>
@@ -5825,6 +5746,8 @@ The company administrator sends feedback to user.                    <strong></s
 <p>
     <strong> </strong>
 </p>
+
+<p><strong>44</strong></p>
 
 ***
 
@@ -6080,6 +6003,8 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
+<p><strong>45</strong></p>
+
 ***
 
 <h2>
@@ -6108,8 +6033,6 @@ The company administrator sends feedback to user.                    <strong></s
     The participant can review user’s list, which mean that user’s information,
     appeals company, specialty area and when to work and approvals.
 </p>
-
-***
 
 <h3>
     6.4.3.2 Test Cases
@@ -6238,6 +6161,11 @@ The company administrator sends feedback to user.                    <strong></s
         </tr>
     </tbody>
 </table>
+
+<p><strong>46</strong></p>
+
+***
+
 <table border="1" cellspacing="0" cellpadding="0">
     <tbody>
         <tr>
@@ -6337,6 +6265,8 @@ The company administrator sends feedback to user.                    <strong></s
         </tr>
     </tbody>
 </table>
+
+<p><strong>47</strong></p>
 
 ***
 
@@ -6495,6 +6425,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
+<p><strong>48</strong></p>
 
 ***
 
@@ -6654,6 +6585,8 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
+<p><strong>49</strong></p>
+
 ***
 
 <h2>
@@ -6806,6 +6739,8 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
+<p><strong>50</strong></p>
+
 ***
 
 <p>
@@ -6955,6 +6890,8 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
+<p><strong>51</strong></p>
+
 ***
 
 <h2>
@@ -7098,6 +7035,8 @@ The company administrator sends feedback to user.                    <strong></s
         </tr>
     </tbody>
 </table>
+
+<p><strong>52</strong></p>
 
 ***
 
@@ -7249,6 +7188,8 @@ The company administrator sends feedback to user.                    <strong></s
 <p>
     <strong> </strong>
 </p>
+
+<p><strong>53</strong></p>
 
 ***
 
@@ -7552,6 +7493,8 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
+<p><strong>54</strong></p>
+
 ***
 
 <p>
@@ -7847,6 +7790,8 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
+<p><strong>55</strong></p>
+
 ***
 
 <h2>
@@ -8008,6 +7953,8 @@ The company administrator sends feedback to user.                    <strong></s
 <p>
     <strong> </strong>
 </p>
+
+<p><strong>56</strong></p>
 
 ***
 
@@ -8303,6 +8250,8 @@ The company administrator sends feedback to user.                    <strong></s
 <p>
     <strong> </strong>
 </p>
+
+<p><strong>57</strong></p>
 
 ***
 
@@ -8603,6 +8552,8 @@ The company administrator sends feedback to user.                    <strong></s
         </tr>
     </tbody>
 </table>
+
+<p><strong>58</strong></p>
 
 ***
 
@@ -8911,6 +8862,8 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
+<p><strong>59</strong></p>
+
 ***
 
 <h2>
@@ -9200,15 +9153,8 @@ The company administrator sends feedback to user.                    <strong></s
 <p>
     <strong> </strong>
 </p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
+
+<p><strong>60</strong></p>
 
 ***
 
@@ -9364,6 +9310,8 @@ The company administrator sends feedback to user.                    <strong></s
 <p>
     <strong> </strong>
 </p>
+
+<p><strong>61</strong></p>
 
 ***
 
@@ -9666,6 +9614,8 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
+<p><strong>62</strong></p>
+
 ***
 
 <h2>
@@ -9825,6 +9775,8 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
+<p><strong>63</strong></p>
+
 ***
 
 <h2>
@@ -9978,6 +9930,8 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
+<p><strong>64</strong></p>
+
 ***
 
 <p>
@@ -10008,3 +9962,5 @@ The company administrator sends feedback to user.                    <strong></s
     feedback of computer science have been invaluable and helped us during the
     preparing this statements and his support kept us on the track.
 </p>
+
+<p><strong>65</strong></p>
