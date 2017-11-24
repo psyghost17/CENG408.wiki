@@ -237,7 +237,7 @@
     23
 </p>
 
-<p><strong>2</strong></p>
+<p align="center"><strong>2</strong></p>
 
 ***
 
@@ -330,7 +330,7 @@
 </strong>
 </p>
 
-<p><strong>3</strong></p>
+<p align="center"><strong>3</strong></p>
 
 ***
 
@@ -441,7 +441,7 @@
     Figure 25: Company Administrator Check/Feedback Interface..................................................................................................................
     38
 </p>
-<p><strong>4</strong></p>
+<p align="center"><strong>4</strong></p>
 
 ***
 
@@ -589,7 +589,7 @@
     <strong> </strong>
 </p>
 
-<p><strong>5</strong></p>
+<p align="center"><strong>5</strong></p>
 
 ***
 
@@ -868,7 +868,7 @@
 </table>
 </p>
 
-<p><strong>6</strong></p>
+<p align="center"><strong>6</strong></p>
 
 ***
 
@@ -1260,7 +1260,7 @@
 </table>
 </p>
 
-<p><strong>7</strong></p>
+<p align="center"><strong>7</strong></p>
 
 ***
 
@@ -1730,7 +1730,7 @@
 </table>
 </p>
 
-<p><strong>8</strong></p>
+<p align="center"><strong>8</strong></p>
 
 ***
 
@@ -2228,7 +2228,7 @@
     <strong> </strong>
 </p>
 
-<p><strong>9</strong></p>
+<p align="center"><strong>9</strong></p>
 
 ***
 
@@ -2708,7 +2708,7 @@
 </table>
 </p>
 
-<p><strong>10</strong></p>
+<p align="center"><strong>10</strong></p>
 
 ***
 
@@ -3071,7 +3071,7 @@ The company administrator sends feedback to user.                    <strong></s
 </table>
 </p>
 
-<p><strong>11</strong></p>
+<p align="center"><strong>11</strong></p>
 
 ***
 
@@ -3604,7 +3604,7 @@ The company administrator sends feedback to user.                    <strong></s
 </table>
 </p>
 
-<p><strong>12</strong></p>
+<p align="center"><strong>12</strong></p>
 
 ***
 
@@ -3963,7 +3963,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>13</strong></p>
+<p align="center"><strong>13</strong></p>
 
 ***
 <p>
@@ -3996,7 +3996,7 @@ The company administrator sends feedback to user.                    <strong></s
     </p>
 </p>
 
-<p><strong>14</strong></p>
+<p align="center"><strong>14</strong></p>
 
 ***
 
@@ -4044,7 +4044,7 @@ The company administrator sends feedback to user.                    <strong></s
     application interface. Than system admin logins to the platform.
 </p>
 
-<p><strong>15</strong></p>
+<p align="center"><strong>15</strong></p>
 
 ***
 
@@ -4081,7 +4081,7 @@ The company administrator sends feedback to user.                    <strong></s
     company list.
 </p>
 
-<p><strong>16</strong></p>
+<p align="center"><strong>16</strong></p>
 
 ***
 
@@ -4118,7 +4118,7 @@ The company administrator sends feedback to user.                    <strong></s
     database system. Selected company marks as removed and removed from list.
 </p>
 
-<p><strong>17</strong></p>
+<p align="center"><strong>17</strong></p>
 
 ***
 
@@ -4155,7 +4155,7 @@ The company administrator sends feedback to user.                    <strong></s
     platform.
 </p>
 
-<p><strong>18</strong></p>
+<p align="center"><strong>18</strong></p>
 
 ***
 
@@ -4192,7 +4192,7 @@ The company administrator sends feedback to user.                    <strong></s
     login to web application.
 </p>
 
-<p><strong>19</strong></p>
+<p align="center"><strong>19</strong></p>
 
 ***
 
@@ -4228,7 +4228,7 @@ The company administrator sends feedback to user.                    <strong></s
 </p>
 </p>
 
-<p><strong>20</strong></p>
+<p align="center"><strong>20</strong></p>
 
 ***
 
@@ -4264,7 +4264,7 @@ The company administrator sends feedback to user.                    <strong></s
     application. Than system, shows matched company on page.
 </p>
 
-<p><strong>21</strong></p>
+<p align="center"><strong>21</strong></p>
 
 ***
 
@@ -4300,7 +4300,7 @@ The company administrator sends feedback to user.                    <strong></s
     shows company information on user interface.
 </p>
 
-<p><strong>22</strong></p>
+<p align="center"><strong>22</strong></p>
 
 ***
 
@@ -4338,7 +4338,7 @@ The company administrator sends feedback to user.                    <strong></s
     interface.
 </p>
 
-<p><strong>23</strong></p>
+<p align="center"><strong>23</strong></p>
 
 ***
 
@@ -4379,7 +4379,7 @@ The company administrator sends feedback to user.                    <strong></s
     shows success message in company administrator interface.
 </p>
 
-<p><strong>24</strong></p>
+<p align="center"><strong>24</strong></p>
 
 ***
 
@@ -4416,7 +4416,7 @@ The company administrator sends feedback to user.                    <strong></s
     interface.
 </p>
 
-<p><strong>25</strong></p>
+<p align="center"><strong>25</strong></p>
 
 ***
 
@@ -4479,7 +4479,7 @@ The company administrator sends feedback to user.                    <strong></s
     credential than redirects to Admin Dashboard Interface.
 </p>
 
-<p><strong>26</strong></p>
+<p align="center"><strong>26</strong></p>
 
 ***
 
@@ -4514,7 +4514,7 @@ The company administrator sends feedback to user.                    <strong></s
     Administrator can view the user’s applications for each company.
 </p>
 
-<p><strong>27</strong></p>
+<p align="center"><strong>27</strong></p>
 
 ***
 
@@ -4550,7 +4550,7 @@ The company administrator sends feedback to user.                    <strong></s
     button. After submits the system sends information to database system.
 </p>
 
-<p><strong>28</strong></p>
+<p align="center"><strong>28</strong></p>
 
 ***
 
@@ -4587,7 +4587,7 @@ The company administrator sends feedback to user.                    <strong></s
     and removed from list.
 </p>
 
-<p><strong>29</strong></p>
+<p align="center"><strong>29</strong></p>
 
 ***
 
@@ -4620,7 +4620,7 @@ The company administrator sends feedback to user.                    <strong></s
     Login interface.
 </p>
 
-<p><strong>30</strong></p>
+<p align="center"><strong>30</strong></p>
 
 ***
 
@@ -4652,7 +4652,7 @@ The company administrator sends feedback to user.                    <strong></s
     can click “Sign Up” button and redirects Register interface.
 </p>
 
-<p><strong>31</strong></p>
+<p align="center"><strong>31</strong></p>
 
 ***
 
@@ -4690,7 +4690,7 @@ The company administrator sends feedback to user.                    <strong></s
     company before.
 </p>
 
-<p><strong>32</strong></p>
+<p align="center"><strong>32</strong></p>
 
 ***
 
@@ -4725,7 +4725,7 @@ The company administrator sends feedback to user.                    <strong></s
     company information.
 </p>
 
-<p><strong>33</strong></p>
+<p align="center"><strong>33</strong></p>
 
 ***
 
@@ -4763,7 +4763,7 @@ The company administrator sends feedback to user.                    <strong></s
     to company information.
 </p>
 
-<p><strong>34</strong></p>
+<p align="center"><strong>34</strong></p>
 
 ***
 
@@ -4800,7 +4800,7 @@ The company administrator sends feedback to user.                    <strong></s
     the user.
 </p>
 
-<p><strong>35</strong></p>
+<p align="center"><strong>35</strong></p>
 
 ***
 
@@ -4837,7 +4837,7 @@ The company administrator sends feedback to user.                    <strong></s
     dashboard.
 </p>
 
-<p><strong>36</strong></p>
+<p align="center"><strong>36</strong></p>
 
 ***
 
@@ -4873,7 +4873,7 @@ The company administrator sends feedback to user.                    <strong></s
     and can approve the user’s report and send message to any user.
 </p>
 
-<p><strong>37</strong></p>
+<p align="center"><strong>37</strong></p>
 
 ***
 
@@ -4911,7 +4911,7 @@ The company administrator sends feedback to user.                    <strong></s
     to user profile interface.
 </p>
 
-<p><strong>38</strong></p>
+<p align="center"><strong>38</strong></p>
 
 ***
 
@@ -5067,7 +5067,7 @@ The company administrator sends feedback to user.                    <strong></s
         document.
     </p>
 
-<p><strong>39</strong></p>
+<p align="center"><strong>39</strong></p>
 
 ***
 
@@ -5124,7 +5124,7 @@ The company administrator sends feedback to user.                    <strong></s
     <br clear="all"/>
 </strong>
 
-<p><strong>40</strong></p>
+<p align="center"><strong>40</strong></p>
 
 ***
 
@@ -5190,7 +5190,7 @@ The company administrator sends feedback to user.                    <strong></s
     confirmation for company.
 </p>
 
-<p><strong>41</strong></p>
+<p align="center"><strong>41</strong></p>
 
 ***
 
@@ -5414,7 +5414,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p><strong>42</strong></p>
+<p align="center"><strong>42</strong></p>
 
 ***
 
@@ -5707,7 +5707,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p><strong>43</strong></p>
+<p align="center"><strong>43</strong></p>
 
 ***
 
@@ -5747,7 +5747,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>44</strong></p>
+<p align="center"><strong>44</strong></p>
 
 ***
 
@@ -6003,7 +6003,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p><strong>45</strong></p>
+<p align="center"><strong>45</strong></p>
 
 ***
 
@@ -6162,7 +6162,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p><strong>46</strong></p>
+<p align="center"><strong>46</strong></p>
 
 ***
 
@@ -6266,7 +6266,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p><strong>47</strong></p>
+<p align="center"><strong>47</strong></p>
 
 ***
 
@@ -6425,7 +6425,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p><strong>48</strong></p>
+<p align="center"><strong>48</strong></p>
 
 ***
 
@@ -6585,7 +6585,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>49</strong></p>
+<p align="center"><strong>49</strong></p>
 
 ***
 
@@ -6739,7 +6739,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p><strong>50</strong></p>
+<p align="center"><strong>50</strong></p>
 
 ***
 
@@ -6890,7 +6890,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p><strong>51</strong></p>
+<p align="center"><strong>51</strong></p>
 
 ***
 
@@ -7036,7 +7036,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p><strong>52</strong></p>
+<p align="center"><strong>52</strong></p>
 
 ***
 
@@ -7189,7 +7189,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>53</strong></p>
+<p align="center"><strong>53</strong></p>
 
 ***
 
@@ -7493,7 +7493,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>54</strong></p>
+<p align="center"><strong>54</strong></p>
 
 ***
 
@@ -7790,7 +7790,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>55</strong></p>
+<p align="center"><strong>55</strong></p>
 
 ***
 
@@ -7954,7 +7954,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>56</strong></p>
+<p align="center"><strong>56</strong></p>
 
 ***
 
@@ -8251,7 +8251,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>57</strong></p>
+<p align="center"><strong>57</strong></p>
 
 ***
 
@@ -8553,7 +8553,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p><strong>58</strong></p>
+<p align="center"><strong>58</strong></p>
 
 ***
 
@@ -8862,7 +8862,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>59</strong></p>
+<p align="center"><strong>59</strong></p>
 
 ***
 
@@ -9154,7 +9154,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>60</strong></p>
+<p align="center"><strong>60</strong></p>
 
 ***
 
@@ -9311,7 +9311,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>61</strong></p>
+<p align="center"><strong>61</strong></p>
 
 ***
 
@@ -9614,7 +9614,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>62</strong></p>
+<p align="center"><strong>62</strong></p>
 
 ***
 
@@ -9775,7 +9775,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>63</strong></p>
+<p align="center"><strong>63</strong></p>
 
 ***
 
@@ -9930,7 +9930,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p><strong>64</strong></p>
+<p align="center"><strong>64</strong></p>
 
 ***
 
@@ -9963,4 +9963,4 @@ The company administrator sends feedback to user.                    <strong></s
     preparing this statements and his support kept us on the track.
 </p>
 
-<p><strong>65</strong></p>
+<p align="center"><strong>65</strong></p>
