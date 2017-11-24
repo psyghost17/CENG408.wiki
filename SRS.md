@@ -21,7 +21,7 @@
     <strong>Software Requirements Specification</strong>
 </p>
 <p align="center">
-    <strong>v1.2</strong>
+    <strong>v1.4</strong>
 </p>
 <p align="center">
     <strong> </strong>
@@ -57,22 +57,7 @@
     <em>201111047</em>
 </p>
 <p align="center">
-Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
+Advisor: <em>Assoc. </em><em>Prof. Reza ZARE HASSANPOUR</em>
 </p>
 <p>
     <strong></strong>
@@ -247,6 +232,8 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
     <strong> </strong>
 </p>
 
+<p align="center"><strong>2</strong></p>
+
 ***
 
 <strong>
@@ -300,33 +287,8 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
+
+<p align="center"><strong>3</strong></p>
 
 ***
 
@@ -438,6 +400,10 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
     specification will be explained.
 </p>
 
+<p align="center"><strong>4</strong></p>
+
+***
+
 <p>
     <strong>2. </strong>
     <strong>Overall Description</strong>
@@ -471,6 +437,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
     end of the project, students will be able to perform internship in suitable
     company with desired department.
 </p>
+
+<p align="center"><strong>5</strong></p>
+
+***
+
 <p>
     <strong>2.2. </strong>
     <strong>Functional Requirements Specification</strong>
@@ -536,6 +507,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     &nbsp;&nbsp;3. A notice message or error message display.
 </p>
+
+<p align="center"><strong>6</strong></p>
+
+***
+
 <p>
     &nbsp;&nbsp;Use Case: Login to Web Application
 </p>
@@ -589,6 +565,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     &nbsp;&nbsp;3. A notice message or error message display.
 </p>
+
+<p align="center"><strong>7</strong></p>
+
+***
+
 <p>
     &nbsp;&nbsp;Use Case: Fill the Information
 </p>
@@ -652,6 +633,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     &nbsp;&nbsp;5. The system gets error message to connection from database system.    <strong></strong>
 </p>
+
+<p align="center"><strong>8</strong></p>
+
+***
+
 <p>
     &nbsp;&nbsp;Use Case: Select Company
 </p>
@@ -718,6 +704,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     &nbsp;&nbsp;5. The system gets error message display.<strong></strong>
 </p>
+
+<p align="center"><strong>9</strong></p>
+
+***
+
 <p>
     &nbsp;&nbsp;Use Case: Search Company
 </p>
@@ -779,33 +770,8 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong></strong>
 </p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong></strong>
-</p>
+
+<p align="center"><strong>10</strong></p>
 
 ***
 
@@ -870,30 +836,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
     &nbsp;&nbsp;3. The system gets error message like “Fill the field.” or “This option
     cannot empty.” on display.
 </p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
+
+<p align="center"><strong>11</strong></p>
+
+***
+
 <p>
     <strong></strong>
 </p>
@@ -978,6 +925,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     &nbsp;&nbsp;7. The system gets error message
 </p>
+
+<p align="center"><strong>12</strong></p>
+
+***
+
 <p>
     &nbsp;&nbsp;Use Case: Remove Company
 </p>
@@ -1045,6 +997,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     &nbsp;&nbsp;6. The system cannot delete the company from database system.
 </p>
+
+<p align="center"><strong>13</strong></p>
+
+***
+
 <p>
     <strong>&nbsp;&nbsp;2.2.3 Company Admin Use Case</strong>
 </p>
@@ -1140,6 +1097,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
     &nbsp;&nbsp;2. The admin sends feedback to user such as “Sorry, your interview result
     failed.” if interview fail.
 </p>
+
+<p align="center"><strong>14</strong></p>
+
+***
+
 <p>
     <strong> &nbsp;&nbsp;2.3 User Characteristics</strong>
 </p>
@@ -1286,6 +1248,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
+
+<p align="center"><strong>15</strong></p>
+
+***
+
 <p>
     <strong>&nbsp;&nbsp;2.5. Requirements Specification</strong>
 </p>
@@ -1542,32 +1509,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
+
+<p align="center"><strong>16</strong></p>
 
 ***
+
 
 <p>
     <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.1.3. Fill the Information</strong>
@@ -1935,6 +1881,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
     </tbody>
 </table>
 </p>
+
+<p align="center"><strong>17</strong></p>
+
+***
+
 <p>
     <strong> </strong>
 </p>
@@ -2195,32 +2146,11 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
+
+<p align="center"><strong>18</strong></p>
 
 ***
+
 
 <p>
     <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.2.1. Remove Company</strong>
@@ -2481,27 +2411,7 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
+<p align="center"><strong>16</strong></p>
 
 ***
 
@@ -2851,15 +2761,8 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
+
+<p align="center"><strong>20</strong></p>
 
 ***
 
@@ -3143,42 +3046,8 @@ Advisor: <em>Asist. </em><em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>    <strong
 <p>
     <strong> </strong>
 </p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
-<p>
-    <strong> </strong>
-</p>
+
+<p align="center"><strong>21</strong></p>
 
 ***
 
@@ -3200,3 +3069,7 @@ Management (APM) in the Digital Enterprise.    <em> Chapter 7 – Managing Web-B
     [4]. Salmons, J. (2012). <em>Cases in online interview research</em>.
     Thousand Oaks, CA: SAGE.
 </p>
+
+<p align="center"><strong>22</strong></p>
+
+***
