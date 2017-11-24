@@ -15,7 +15,7 @@ Innovative System Design and Development II<br>
 P210623
 <br><br>
 <i>Akın Taşkın<br><i>201111047</i><br><br>
-Advisor:<i>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</i>
+Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
 </p><br><br<br>
 
 ***
@@ -114,6 +114,8 @@ Advisor:<i>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</i>
     7
 </p>
 
+<p align="center"><strong>2</strong></p>
+
 ***
 
 **Abstract**
@@ -128,6 +130,8 @@ Advisor:<i>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</i>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bilgisayar mühendisliği öğrencileri mezun olabilmeleri için eğitimin teorik kısmı kadar önemli olan staj tecrübesine sahip olması gerekmektedir. Fakat, uygun bir iş alanı bulmak eğitim dönemi içerisinde çok fazla vakit almaktadır ve bir öğrencinin en çok istenen şirketlerin stajyer isteklerini kaçırabilmesi muhtemeldir. Ayrıca, her öğrencinin farklı yetenekler ve bilgisayar bilimlerine çeşitli ilgileri bulunmaktadır. Bizim “Staj Yönetim Sistemi” projemiz bu sorunlara bir çözüm sağlamaktadır. Öğrenci yetenekleri transkriptleri olacak ve proje Çankaya Üniversitesi Mühendislik Fakultesi staj yönetmelikleri esas alınarak belirlenmiştir. Bu proje ile, teorik yeteneklerini etkili staj deneyimine çevirmek için uygun staj yeri arayan Çankaya Üniversitesi bilgisayar mühendisliği öğrencilerinin çalışmalarını kolaylaştırmayı amaçlıyoruz.
 
+<p align="center"><strong>3</strong></p>
+
 ***
 
 **1. Introduction**
@@ -141,6 +145,8 @@ Advisor:<i>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</i>
 &nbsp;&nbsp;**1.2 Solution Statement**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To eliminate these problems which we mentioned, our project’s aim is to developed a user-friendly web-based system to pair students with companies according to theoretical skills of students and requests of organizations. To make this possible, we will design and develop a novel maximal matching algorithm with using multiple criteria. The companies can arrange online interviews to test students that the system matches. The system will collect feedbacks from both students and companies for maintenance.
+
+<p align="center"><strong>4</strong></p>
 
 ***
 
@@ -159,6 +165,8 @@ Advisor:<i>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</i>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Recently, the maximum matching problem has received great attention in the self-confident stable community.  In the previous work, self-stabilizing maximal matching algorithms has given few solve the issues algorithms, such as opposing and equitable class daemon, the successive opposing daemon, as well as the simultaneous daemon. For this problem, self-stabilizing maximal matching algorithm combines all of these algorithms in the same time complexity as the previous best algorithms for opposing, equitable class, successive opposing daemon and simultaneous daemon. Also, this algorithm improves the previous best time complexity for a distributed opposing daemon. [3]
 
+<p align="center"><strong>5</strong></p>
+
 ***
 
 &nbsp;&nbsp;**2.4 Stable Marriage Problem**
@@ -167,6 +175,7 @@ Advisor:<i>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</i>
 The best solution concept is that for set that has right to propose, the elements in that set are matched to best possible preferences, and N is a stable set of pairs. The best solution for men is the worst solution for women. The best solution for women is the worst solution for men. 
 In the case of stable marriage problem exponential number can be solution. Using Gale-Shapley algorithm in O(n2) complexity, O(n2logn) provides method that finds some of these solutions in complexity and algorithm that has been prepared by that method. [5]
 
+<p align="center"><strong>6</strong></p>
 ***
 
 <p>
@@ -194,6 +203,8 @@ In the case of stable marriage problem exponential number can be solution. Using
     defined in the Software Requirement Specifications (SRS) as well as the all
     functional requirements.
 </p>
+
+<p align="center"><strong>7</strong></p>
 
 ***
 
@@ -309,6 +320,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     </li>
 </ul>
 
+<p align="center"><strong>8</strong></p>
 
 ***
 
@@ -333,3 +345,5 @@ self-stabilizing maximal matching algorithm.    <em>Theoretical Computer Science
 <p>
 [5] Irving, W, R., (1990). Stable marriage and indifference.    <em>Discrete Applied Mathematics, </em>pp.261-272.
 </p>
+
+<p align="center"><strong>9</strong></p>
