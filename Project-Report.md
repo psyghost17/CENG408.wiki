@@ -197,6 +197,11 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
     5.3.2. Database
     Diagram...............................................................................................................40
 </p>
+
+<p align="center"><strong>2</strong></p>
+
+***
+
 <p>
     5.4. Sequence
     Diagrams....................................................................................................................41
@@ -294,7 +299,7 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
     7
 </p>
 
-<p align="center"><strong>2</strong></p>
+<p align="center"><strong>3</strong></p>
 
 ***
 
@@ -310,7 +315,7 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bilgisayar mühendisliği öğrencileri mezun olabilmeleri için eğitimin teorik kısmı kadar önemli olan staj tecrübesine sahip olması gerekmektedir. Fakat, uygun bir iş alanı bulmak eğitim dönemi içerisinde çok fazla vakit almaktadır ve bir öğrencinin en çok istenen şirketlerin stajyer isteklerini kaçırabilmesi muhtemeldir. Ayrıca, her öğrencinin farklı yetenekler ve bilgisayar bilimlerine çeşitli ilgileri bulunmaktadır. Bizim “Staj Yönetim Sistemi” projemiz bu sorunlara bir çözüm sağlamaktadır. Öğrenci yetenekleri transkriptleri olacak ve proje Çankaya Üniversitesi Mühendislik Fakultesi staj yönetmelikleri esas alınarak belirlenmiştir. Bu proje ile, teorik yeteneklerini etkili staj deneyimine çevirmek için uygun staj yeri arayan Çankaya Üniversitesi bilgisayar mühendisliği öğrencilerinin çalışmalarını kolaylaştırmayı amaçlıyoruz.
 
-<p align="center"><strong>3</strong></p>
+<p align="center"><strong>5</strong></p>
 
 ***
 
@@ -326,7 +331,7 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To eliminate these problems which we mentioned, our project’s aim is to developed a user-friendly web-based system to pair students with companies according to theoretical skills of students and requests of organizations. To make this possible, we will design and develop a novel maximal matching algorithm with using multiple criteria. The companies can arrange online interviews to test students that the system matches. The system will collect feedbacks from both students and companies for maintenance.
 
-<p align="center"><strong>4</strong></p>
+<p align="center"><strong>6</strong></p>
 
 ***
 
@@ -345,7 +350,7 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Recently, the maximum matching problem has received great attention in the self-confident stable community.  In the previous work, self-stabilizing maximal matching algorithms has given few solve the issues algorithms, such as opposing and equitable class daemon, the successive opposing daemon, as well as the simultaneous daemon. For this problem, self-stabilizing maximal matching algorithm combines all of these algorithms in the same time complexity as the previous best algorithms for opposing, equitable class, successive opposing daemon and simultaneous daemon. Also, this algorithm improves the previous best time complexity for a distributed opposing daemon. [3]
 
-<p align="center"><strong>5</strong></p>
+<p align="center"><strong>7</strong></p>
 
 ***
 
@@ -355,7 +360,7 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
 The best solution concept is that for set that has right to propose, the elements in that set are matched to best possible preferences, and N is a stable set of pairs. The best solution for men is the worst solution for women. The best solution for women is the worst solution for men. 
 In the case of stable marriage problem exponential number can be solution. Using Gale-Shapley algorithm in O(n2) complexity, O(n2logn) provides method that finds some of these solutions in complexity and algorithm that has been prepared by that method. [5]
 
-<p align="center"><strong>6</strong></p>
+<p align="center"><strong>8</strong></p>
 ***
 
 <p>
@@ -384,13 +389,13 @@ In the case of stable marriage problem exponential number can be solution. Using
     functional requirements.
 </p>
 
-<p align="center"><strong>7</strong></p>
+<p align="center"><strong>9</strong></p>
 
 ***
 
 <p>
     <strong>&nbsp;&nbsp;3.2. </strong>
-    <strong>Platforms Will be Used</strong>
+    <strong>Platforms Will Be Used</strong>
 </p>
 <p>
     <strong> </strong>
@@ -500,19 +505,20 @@ In the case of stable marriage problem exponential number can be solution. Using
     </li>
 </ul>
 
-<p align="center"><strong>8</strong></p>
+<p align="center"><strong>10</strong></p>
 
 ***
 
 <strong>
     <br clear="all"/>
 </strong>
+<p><strong>4. Software Requirements Specification</strong>
 <p>
-    <strong>1. </strong>
+    <strong>4.1. </strong>
     <strong>Introduction</strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;1.1. </strong>
+    <strong>&nbsp;&nbsp;4.1.1. </strong>
     <strong>Purpose</strong>
     <strong></strong>
 </p>
@@ -524,7 +530,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     system and database entities are explained.
 </p>
 <p>
-    <strong>&nbsp;&nbsp;1.2. </strong>
+    <strong>&nbsp;&nbsp;4.1.2. </strong>
     <strong>Scope of Project</strong>
 </p>
 <p>
@@ -556,12 +562,12 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 
-<p align="center"><strong>3</strong></p>
+<p align="center"><strong>11</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;1.3. </strong>
+    <strong>&nbsp;&nbsp;4.1.3. </strong>
     <strong>Definitions</strong>
 </p>
 <p align="center">
@@ -653,7 +659,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;1.4. </strong>
+    <strong>&nbsp;&nbsp;4.1.4. </strong>
     <strong>Overview of the Document</strong>
     <strong></strong>
 </p>
@@ -668,16 +674,16 @@ In the case of stable marriage problem exponential number can be solution. Using
     specification will be explained.
 </p>
 
-<p align="center"><strong>4</strong></p>
+<p align="center"><strong>12</strong></p>
 
 ***
 
 <p>
-    <strong>2. </strong>
+    <strong>4.2. </strong>
     <strong>Overall Description</strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;2.1. </strong>
+    <strong>&nbsp;&nbsp;4.2.1. </strong>
     <strong>Product Perspective</strong>
     <strong></strong>
 </p>
@@ -691,7 +697,7 @@ In the case of stable marriage problem exponential number can be solution. Using
 </p>
 </p>
 <p align="center">
-    <i>Figure 1: Common Use Case</i>
+    <i>Figure 2: Common Use Case</i>
 </p>
 <p>
     &nbsp;&nbsp;&nbsp;&nbsp;As in figure 1, Internship Management System has three actors and one
@@ -706,16 +712,16 @@ In the case of stable marriage problem exponential number can be solution. Using
     company with desired department.
 </p>
 
-<p align="center"><strong>5</strong></p>
+<p align="center"><strong>13</strong></p>
 
 ***
 
 <p>
-    <strong>2.2. </strong>
+    <strong>4.2.2. </strong>
     <strong>Functional Requirements Specification</strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;2.2.1. </strong>
+    <strong>&nbsp;&nbsp;4.2.2.1. </strong>
     <strong>&nbsp;&nbsp;User Use Case</strong>
 </p>
 <p>
@@ -734,7 +740,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     </strong>
 </p>
 <p align="center">
-    <i>Figure 2: Register to Web Application</i>
+    <i>Figure 3: Register to Web Application</i>
 </p>
 <p>
     <strong>&nbsp;&nbsp;General Description</strong>
@@ -776,7 +782,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     &nbsp;&nbsp;3. A notice message or error message display.
 </p>
 
-<p align="center"><strong>6</strong></p>
+<p align="center"><strong>14</strong></p>
 
 ***
 
@@ -796,7 +802,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     </strong>
 </p>
 <p align="center">
-    <i>Figure 3:Login to Web Application</i>
+    <i>Figure 4:Login to Web Application</i>
 </p>
 <p>
     <strong>&nbsp;&nbsp;General Description</strong>
@@ -834,7 +840,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     &nbsp;&nbsp;3. A notice message or error message display.
 </p>
 
-<p align="center"><strong>7</strong></p>
+<p align="center"><strong>15</strong></p>
 
 ***
 
@@ -854,7 +860,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     </strong>
 </p>
 <p align="center">
-    <i>Figure 4: Fill the Information</i><strong></strong>
+    <i>Figure 5: Fill the Information</i><strong></strong>
 </p>
 <p>
     <strong>&nbsp;&nbsp;General Description</strong>
@@ -902,7 +908,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     &nbsp;&nbsp;5. The system gets error message to connection from database system.    <strong></strong>
 </p>
 
-<p align="center"><strong>8</strong></p>
+<p align="center"><strong>16</strong></p>
 
 ***
 
@@ -922,7 +928,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     </strong>
 </p>
 <p align="center">
-    <i>Figure 5: Select Company</i><strong></strong>
+    <i>Figure 6: Select Company</i><strong></strong>
 </p>
 <p>
     <strong>&nbsp;&nbsp;General Description</strong>
@@ -973,7 +979,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     &nbsp;&nbsp;5. The system gets error message display.<strong></strong>
 </p>
 
-<p align="center"><strong>9</strong></p>
+<p align="center"><strong>17</strong></p>
 
 ***
 
@@ -993,7 +999,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     </strong>
 </p>
 <p align="center">
-    <i>Figure 6: Search Company</i><strong></strong>
+    <i>Figure 7: Search Company</i><strong></strong>
 </p>
 <p>
     <strong>&nbsp;&nbsp;General Description</strong>
@@ -1039,7 +1045,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong></strong>
 </p>
 
-<p align="center"><strong>10</strong></p>
+<p align="center"><strong>18</strong></p>
 
 ***
 
@@ -1059,7 +1065,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     </strong>
 </p>
 <p align="center">
-    <i>Figure 7: Interview</i><strong></strong>
+    <i>Figure 8: Interview</i><strong></strong>
 </p>
 <p>
     <strong> </strong>
@@ -1105,7 +1111,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     cannot empty.” on display.
 </p>
 
-<p align="center"><strong>11</strong></p>
+<p align="center"><strong>19</strong></p>
 
 ***
 
@@ -1119,7 +1125,7 @@ In the case of stable marriage problem exponential number can be solution. Using
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;2.2.2 </strong>
+    <strong>&nbsp;&nbsp;4.2.2.2 </strong>
     <strong>System Admin Use Case</strong>
 </p>
 <p>
@@ -1136,7 +1142,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     />
 </p>
 <p align="center">
-    <i>Figure 8: Add Company</i>
+    <i>Figure 9: Add Company</i>
 </p>
 <p>
     <strong>&nbsp;&nbsp;General Description</strong>
@@ -1194,7 +1200,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     &nbsp;&nbsp;7. The system gets error message
 </p>
 
-<p align="center"><strong>12</strong></p>
+<p align="center"><strong>20</strong></p>
 
 ***
 
@@ -1212,7 +1218,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     />
 </p>
 <p align="center">
-    <i>Figure 9: Remove Company</i>
+    <i>Figure 10: Remove Company</i>
 </p>
 <p>
     <strong>&nbsp;&nbsp;General Description</strong>
@@ -1266,12 +1272,12 @@ In the case of stable marriage problem exponential number can be solution. Using
     &nbsp;&nbsp;6. The system cannot delete the company from database system.
 </p>
 
-<p align="center"><strong>13</strong></p>
+<p align="center"><strong>21</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;2.2.3 Company Admin Use Case</strong>
+    <strong>&nbsp;&nbsp;4.2.2.3 Company Admin Use Case</strong>
 </p>
 <p>
     <strong> </strong>
@@ -1290,7 +1296,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     </strong>
 </p>
 <p align="center">
-    <i>Figure 10: Check Interview</i><strong></strong>
+    <i>Figure 11: Check Interview</i><strong></strong>
 </p>
 <p>
     <strong>&nbsp;&nbsp;General Description</strong>
@@ -1320,6 +1326,10 @@ In the case of stable marriage problem exponential number can be solution. Using
 <p>
     &nbsp;&nbsp;2. The system gets error message to connection from database system.
 </p>
+<p align="center"><strong>22</strong></p>
+
+***
+
 <p>
     &nbsp;&nbsp;Use Case: Send Feedback
 </p>
@@ -1336,7 +1346,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     </strong>
 </p>
 <p align="center">
-    <i>Figure 11: Send Feedback</i><strong></strong>
+    <i>Figure 12: Send Feedback</i><strong></strong>
 </p>
 <p>
     <strong>&nbsp;&nbsp;General Description</strong>
@@ -1366,12 +1376,12 @@ In the case of stable marriage problem exponential number can be solution. Using
     failed.” if interview fail.
 </p>
 
-<p align="center"><strong>14</strong></p>
+<p align="center"><strong>23</strong></p>
 
 ***
 
 <p>
-    <strong> &nbsp;&nbsp;2.3 User Characteristics</strong>
+    <strong> &nbsp;&nbsp;4.2.3 User Characteristics</strong>
 </p>
 <ul type="disc">
     <li>
@@ -1390,7 +1400,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     </li>
 </ul>
 <p>
-    <strong>&nbsp;&nbsp;2.4 Non-Functional Requirements</strong>
+    <strong>&nbsp;&nbsp;4.2.4 Non-Functional Requirements</strong>
 </p>
 <p align="center">
 <table border="1" cellspacing="0" cellpadding="0">
@@ -1517,21 +1527,21 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 
-<p align="center"><strong>15</strong></p>
+<p align="center"><strong>24</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;2.5. Requirements Specification</strong>
+    <strong>&nbsp;&nbsp;4.2.5. Requirements Specification</strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;2.5.1. Functional Requirements</strong>
+    <strong>&nbsp;&nbsp;4.2.5.1. Functional Requirements</strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.1. User Use Case</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.1. User Use Case</strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.1.1. Register to Web Application</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.1.1. Register to Web Application</strong>
 </p>
 <p align="center">
 <table border="0" cellspacing="0" cellpadding="0">
@@ -1655,7 +1665,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.1.2. Login to Web Application</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.1.2. Login to Web Application</strong>
 </p>
 <p align="center">
 <table border="0" cellspacing="0" cellpadding="0">
@@ -1778,13 +1788,13 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 
-<p align="center"><strong>16</strong></p>
+<p align="center"><strong>25</strong></p>
 
 ***
 
 
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.1.3. Fill the Information</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.1.3. Fill the Information</strong>
 </p>
 <p align="center">
 <table border="0" cellspacing="0" cellpadding="0">
@@ -1909,7 +1919,7 @@ In the case of stable marriage problem exponential number can be solution. Using
 </table>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.1.4. Search Company</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.1.4. Search Company</strong>
 </p>
 <p align="center">
 <table border="0" cellspacing="0" cellpadding="0">
@@ -2030,7 +2040,7 @@ In the case of stable marriage problem exponential number can be solution. Using
 </table>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.1.5. Select Company</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.1.5. Select Company</strong>
 </p>
 <p align="center">
 <table border="0" cellspacing="0" cellpadding="0">
@@ -2150,7 +2160,7 @@ In the case of stable marriage problem exponential number can be solution. Using
 </table>
 </p>
 
-<p align="center"><strong>17</strong></p>
+<p align="center"><strong>26</strong></p>
 
 ***
 
@@ -2158,7 +2168,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.1.6. Interview</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.1.6. Interview</strong>
 </p>
 <p align="center">
 <table border="0" cellspacing="0" cellpadding="0">
@@ -2282,10 +2292,10 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.2. System Admin Use Case</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.2. System Admin Use Case</strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.2.1. Add Company</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.2.1. Add Company</strong>
 </p>
 <p align="center">
 <table border="0" cellspacing="0" cellpadding="0">
@@ -2415,13 +2425,13 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 
-<p align="center"><strong>18</strong></p>
+<p align="center"><strong>27</strong></p>
 
 ***
 
 
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.2.1. Remove Company</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.2.1. Remove Company</strong>
 </p>
 <p align="center">
 <table border="0" cellspacing="0" cellpadding="0">
@@ -2550,10 +2560,10 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.3. Company Admin Use Case</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.3. Company Admin Use Case</strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.3.1. Check Interview</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.3.1. Check Interview</strong>
 </p>
 <p align="center">
 <table border="0" cellspacing="0" cellpadding="0">
@@ -2679,12 +2689,12 @@ In the case of stable marriage problem exponential number can be solution. Using
 <p>
     <strong> </strong>
 </p>
-<p align="center"><strong>16</strong></p>
+<p align="center"><strong>28</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.3.2. Send Feedback</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.1.3.2. Send Feedback</strong>
 </p>
 <p align="center">
 <table border="0" cellspacing="0" cellpadding="0">
@@ -2813,10 +2823,10 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;2.5.2. Logical Database Requirements</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.2. Logical Database Requirements</strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.2.1. Admin Database Entity</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.2.1. Admin Database Entity</strong>
 </p>
 <p align="center">
 <table border="1" cellspacing="0" cellpadding="0">
@@ -2879,7 +2889,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.2.2. User Database Entity</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.2.2. User Database Entity</strong>
 </p>
 <p align="center">
 <table border="1" cellspacing="0" cellpadding="0">
@@ -3030,12 +3040,12 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 
-<p align="center"><strong>20</strong></p>
+<p align="center"><strong>29</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.2.3. Company Database Entity</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.2.3. Company Database Entity</strong>
 </p>
 <p align="center">
 <table border="1" cellspacing="0" cellpadding="0">
@@ -3249,7 +3259,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.2.5. Category Database Entity</strong>
+    <strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.5.2.5. Category Database Entity</strong>
 </p>
 <p align="center">
 <table border="1" cellspacing="0" cellpadding="0">
@@ -3315,19 +3325,16 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 
-<p align="center"><strong>21</strong></p>
-
-***
-
+<p><strong>5. Software Design Description</strong>
 <p>
-    <strong>1. </strong>
+    <strong>5.1. </strong>
     <strong>Introduction</strong>
 </p>
 <p>
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;1.1. </strong>
+    <strong>&nbsp;5.1.1. </strong>
     <strong> Purpose</strong>
 </p>
 <p>
@@ -3341,7 +3348,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     explained.
 </p>
 <p>
-    <strong>&nbsp;1.2. </strong>
+    <strong>&nbsp;5.1.2. </strong>
     <strong>Scope of Project</strong>
 </p>
 <p>
@@ -3356,8 +3363,13 @@ In the case of stable marriage problem exponential number can be solution. Using
     interview to test students that the system matches. The system will collect
     feedbacks from both students and companies for maintenance.
 </p>
+
+<p align="center"><strong>30</strong></p>
+
+***
+
 <p>
-    <strong>&nbsp;1.3. </strong>
+    <strong>&nbsp;5.1.3. </strong>
     <strong>Definitions</strong>
 </p>
 <p>
@@ -3463,12 +3475,8 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 
-<p align="center"><strong>5</strong></p>
-
-***
-
 <p>
-    <strong>&nbsp;1.4. </strong>
+    <strong>&nbsp;5.1.4. </strong>
     <strong>Overview of Document</strong>
 </p>
 <p>
@@ -3487,19 +3495,23 @@ In the case of stable marriage problem exponential number can be solution. Using
 <p>
     <strong> </strong>
 </p>
+<p align="center"><strong>31</strong></p>
+
+***
+
 <p>
-    <strong>2. </strong>
+    <strong>5.2. </strong>
     <strong>Architectural Design</strong>
 </p>
 <p>
-    <strong>&nbsp;2.1. </strong>
+    <strong>&nbsp;5.2.1. </strong>
     <strong>Web System Architecture</strong>
 </p>
 <p>
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;2.1.1 Login Page</strong>
+    <strong>&nbsp;&nbsp;&nbsp;5.2.1.1 Login Page</strong>
 </p>
 <p>
     <strong> </strong>
@@ -3742,12 +3754,12 @@ In the case of stable marriage problem exponential number can be solution. Using
 </table>
 </p>
 
-<p align="center"><strong>6</strong></p>
+<p align="center"><strong>32</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;2.1.2 Dashboard Page</strong>
+    <strong>&nbsp;&nbsp;&nbsp;5.2.1.2 Dashboard Page</strong>
 </p>
 <p>
     <strong> </strong>
@@ -4134,12 +4146,12 @@ In the case of stable marriage problem exponential number can be solution. Using
 </table>
 </p>
 
-<p align="center"><strong>7</strong></p>
+<p align="center"><strong>33</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;2.1.3 Register Page</strong>
+    <strong>&nbsp;&nbsp;&nbsp;5.2.1.3 Register Page</strong>
 </p>
 <p>
     <strong> </strong>
@@ -4372,7 +4384,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;2.1.4 Login Page</strong>
+    <strong>&nbsp;&nbsp;5.2.1.4 Login Page</strong>
 </p>
 <p>
     <strong> </strong>
@@ -4604,12 +4616,12 @@ In the case of stable marriage problem exponential number can be solution. Using
 </table>
 </p>
 
-<p align="center"><strong>8</strong></p>
+<p align="center"><strong>34</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;2.1.5 Main Page</strong>
+    <strong>&nbsp;&nbsp;5.2.1.5 Main Page</strong>
 </p>
 <p>
     <strong> </strong>
@@ -4856,7 +4868,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;2.1.6 Company Page</strong>
+    <strong>&nbsp;&nbsp;5.2.1.6 Company Page</strong>
 </p>
 <p>
     <strong> </strong>
@@ -5102,12 +5114,12 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 
-<p align="center"><strong>9</strong></p>
+<p align="center"><strong>35</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;2.1.7 Profile Page</strong>
+    <strong>&nbsp;&nbsp;5.2.1.7 Profile Page</strong>
 </p>
 <p>
     <strong> </strong>
@@ -5345,7 +5357,7 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;2.1.8 Interview</strong>
+    <strong>&nbsp;&nbsp;5.2.1.8 Interview</strong>
 </p>
 <p>
     <strong> </strong>
@@ -5582,12 +5594,12 @@ In the case of stable marriage problem exponential number can be solution. Using
 </table>
 </p>
 
-<p align="center"><strong>10</strong></p>
+<p align="center"><strong>36</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;2.1.9 Check Interview</strong>
+    <strong>&nbsp;&nbsp;5.2.1.9 Check Interview</strong>
 </p>
 <p>
     <strong> </strong>
@@ -5945,26 +5957,26 @@ The company administrator sends feedback to user.                    <strong></s
 </table>
 </p>
 
-<p align="center"><strong>11</strong></p>
+<p align="center"><strong>37</strong></p>
 
 ***
 
 <p>
-    <strong>3. </strong>
+    <strong>5.3. </strong>
     <strong>Database Design</strong>
 </p>
 <p>
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;3.1. </strong>
+    <strong>&nbsp;&nbsp;5.3.1. </strong>
     <strong>Database Tables</strong>
 </p>
 <p>
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;3.1.1. Roles Table</strong>
+    <strong>&nbsp;&nbsp;&nbsp;5.3.1.1. Roles Table</strong>
 </p>
 <p>
     <strong> </strong>
@@ -6050,7 +6062,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;3.1.2. Role Users Table</strong>
+    <strong>&nbsp;&nbsp;&nbsp;5.3.1.2. Role Users Table</strong>
 </p>
 <p>
     <strong> </strong>
@@ -6116,7 +6128,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;3.1.3. User Type Table</strong>
+    <strong>&nbsp;&nbsp;&nbsp;5.3.1.3. User Type Table</strong>
 </p>
 <p align="center">
 <table border="1" cellspacing="0" cellpadding="0">
@@ -6193,7 +6205,7 @@ The company administrator sends feedback to user.                    <strong></s
 </table>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;3.1.4. Users Table</strong>
+    <strong>&nbsp;&nbsp;&nbsp;5.3.1.4. Users Table</strong>
 </p>
 <p>
     <strong> </strong>
@@ -6347,7 +6359,7 @@ The company administrator sends feedback to user.                    <strong></s
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;3.1.5. Categories Table</strong>
+    <strong>&nbsp;&nbsp;&nbsp;5.3.1.5. Categories Table</strong>
 </p>
 <p>
     <strong> </strong>
@@ -6478,12 +6490,12 @@ The company administrator sends feedback to user.                    <strong></s
 </table>
 </p>
 
-<p align="center"><strong>12</strong></p>
+<p align="center"><strong>38</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;3.1.6. Companies Table</strong>
+    <strong>&nbsp;&nbsp;&nbsp;5.3.1.6. Companies Table</strong>
 </p>
 <p>
     <strong> </strong>
@@ -6702,7 +6714,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;&nbsp;3.1.7. Interview Table</strong>
+    <strong>&nbsp;&nbsp;&nbsp;5.3.1.7. Interview Table</strong>
 </p>
 <p>
     <strong> </strong>
@@ -6837,11 +6849,11 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>13</strong></p>
+<p align="center"><strong>39</strong></p>
 
 ***
 <p>
-    <strong>3.2. </strong>
+    <strong>5.3.2. </strong>
     <strong>Database Diagram</strong>
 </p>
 <p>
@@ -6866,11 +6878,11 @@ The company administrator sends feedback to user.                    <strong></s
 </p>
 <p>
     <p align="center">
-    <i>Figure 1: Database Diagram</i>
+    <i>Figure 13: Database Diagram</i>
     </p>
 </p>
 
-<p align="center"><strong>14</strong></p>
+<p align="center"><strong>40</strong></p>
 
 ***
 
@@ -6879,14 +6891,14 @@ The company administrator sends feedback to user.                    <strong></s
 </p>
 
 <p>
-    <strong>4. </strong>
+    <strong>5.4. </strong>
     <strong>Sequence Diagrams</strong>
 </p>
 <p>
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;4.1. </strong>
+    <strong>&nbsp;5.4.1. </strong>
     <strong>Login to Web Application</strong>
 </p>
 <p>
@@ -6909,7 +6921,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 2: Login to Web Application Interface for Admin</i>
+    <i>Figure 14: Login to Web Application Interface for Admin</i>
 </p>
 <p>
     &nbsp;&nbsp;As in figure 2, system admin enters ID information in the Web application
@@ -6918,12 +6930,12 @@ The company administrator sends feedback to user.                    <strong></s
     application interface. Than system admin logins to the platform.
 </p>
 
-<p align="center"><strong>15</strong></p>
+<p align="center"><strong>41</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;4.2. </strong>
+    <strong>&nbsp;5.4.2. </strong>
     <strong>Add Company</strong>
 </p>
 <p>
@@ -6945,7 +6957,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 3: Add Company</i>
+    <i>Figure 15: Add Company</i>
 </p>
 <p>
     &nbsp;&nbsp;As in figure 3, system administrator clicks the “Add” button. Than types
@@ -6955,12 +6967,12 @@ The company administrator sends feedback to user.                    <strong></s
     company list.
 </p>
 
-<p align="center"><strong>16</strong></p>
+<p align="center"><strong>42</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;4.3. </strong>
+    <strong>&nbsp;5.4.3. </strong>
     <strong>Remove Company</strong>
 </p>
 <p>
@@ -6982,7 +6994,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 4: Remove Company</i>
+    <i>Figure 16: Remove Company</i>
 </p>
 <p>
     &nbsp;&nbsp;As in figure 4, system admin clicks the company list for see all company
@@ -6992,12 +7004,12 @@ The company administrator sends feedback to user.                    <strong></s
     database system. Selected company marks as removed and removed from list.
 </p>
 
-<p align="center"><strong>17</strong></p>
+<p align="center"><strong>43</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;4.4. </strong>
+    <strong>&nbsp;5.4.4. </strong>
     <strong> Register to Web Application</strong>
 </p>
 
@@ -7019,7 +7031,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 5: Register to Web Application Interface</i>
+    <i>Figure 17: Register to Web Application Interface</i>
 </p>
 <p>
     &nbsp;&nbsp;As in figure 5, user indicates the personal information like as username,
@@ -7029,12 +7041,12 @@ The company administrator sends feedback to user.                    <strong></s
     platform.
 </p>
 
-<p align="center"><strong>18</strong></p>
+<p align="center"><strong>44</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;4.5. </strong>
+    <strong>&nbsp;5.4.5. </strong>
     <strong> Login to Web Application</strong>
 </p>
 <p>
@@ -7057,7 +7069,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 6: Login to Web Application</i>
+    <i>Figure 18: Login to Web Application</i>
 </p>
 <p>
     &nbsp;&nbsp;As in figure 6, user enters information in web application interface, than
@@ -7066,12 +7078,12 @@ The company administrator sends feedback to user.                    <strong></s
     login to web application.
 </p>
 
-<p align="center"><strong>19</strong></p>
+<p align="center"><strong>45</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;4.6. </strong>
+    <strong>&nbsp;5.4.6. </strong>
     <strong> Fill the Information</strong>
 </p>
 <p>
@@ -7091,7 +7103,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 7: Fill the Information</i>
+    <i>Figure 19: Fill the Information</i>
 </p>
 </p>
 <p>
@@ -7102,12 +7114,12 @@ The company administrator sends feedback to user.                    <strong></s
 </p>
 </p>
 
-<p align="center"><strong>20</strong></p>
+<p align="center"><strong>46</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;4.7. </strong>
+    <strong>&nbsp;5.4.7. </strong>
     <strong> Search Company</strong>
 </p>
 <p>
@@ -7129,7 +7141,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 8: Search Company</i>
+    <i>Figure 20: Search Company</i>
 </p>
 <p>
     &nbsp;&nbsp;As in figure 8, user types keywords or selects criteria on search bar.
@@ -7138,12 +7150,12 @@ The company administrator sends feedback to user.                    <strong></s
     application. Than system, shows matched company on page.
 </p>
 
-<p align="center"><strong>21</strong></p>
+<p align="center"><strong>47</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;4.8. </strong>
+    <strong>&nbsp;5.4.8. </strong>
     <strong> Select Company</strong>
 </p>
 <p>
@@ -7165,7 +7177,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 9: Select Company</i>
+    <i>Figure 21: Select Company</i>
 </p>
 <p>
     &nbsp;&nbsp;As in figure 9, user select a company on shown list. Than the system,
@@ -7174,12 +7186,12 @@ The company administrator sends feedback to user.                    <strong></s
     shows company information on user interface.
 </p>
 
-<p align="center"><strong>22</strong></p>
+<p align="center"><strong>48</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;4.9. </strong>
+    <strong>&nbsp;5.4.9. </strong>
     <strong> Interview</strong>
 </p>
 <p>
@@ -7201,7 +7213,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 10: Interview</i>
+    <i>Figure 22: Interview</i>
 </p>
 <p>
     &nbsp;&nbsp;As in figure 10, user clicks interview from the selected company. System
@@ -7212,12 +7224,12 @@ The company administrator sends feedback to user.                    <strong></s
     interface.
 </p>
 
-<p align="center"><strong>23</strong></p>
+<p align="center"><strong>49</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;4.10. </strong>
+    <strong>&nbsp;5.4.10. </strong>
     <strong>Check Interview</strong>
 </p>
 <p>
@@ -7239,7 +7251,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 11: Check Interview</i>
+    <i>Figure 23: Check Interview</i>
 </p>
 <p>
     &nbsp;&nbsp;As in figure 11, company administrator clicks the view interview reports
@@ -7253,12 +7265,12 @@ The company administrator sends feedback to user.                    <strong></s
     shows success message in company administrator interface.
 </p>
 
-<p align="center"><strong>24</strong></p>
+<p align="center"><strong>50</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;4.11. </strong>
+    <strong>&nbsp;5.4.11. </strong>
     <strong>Send Feedback</strong>
 </p>
 <p>
@@ -7280,7 +7292,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 12: Send Feedback</i>
+    <i>Figure 24: Send Feedback</i>
 </p>
 <p>
     &nbsp;&nbsp;As in figure 12, company administrator completes the interview evaluate and
@@ -7290,19 +7302,19 @@ The company administrator sends feedback to user.                    <strong></s
     interface.
 </p>
 
-<p align="center"><strong>25</strong></p>
+<p align="center"><strong>51</strong></p>
 
 ***
 
 <p>
-    <strong>5. </strong>
+    <strong>5.5 </strong>
     <strong>User Interface Design</strong>
 </p>
 <p>
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;5.1. </strong>
+    <strong>&nbsp;5.5.1. </strong>
     <strong>Overview of User Interface</strong>
 </p>
 <p>
@@ -7317,14 +7329,14 @@ The company administrator sends feedback to user.                    <strong></s
 </p>
 
 <p>
-    <strong>&nbsp;5.2. </strong>
+    <strong>&nbsp;5.5.2. </strong>
     <strong>Web Interface Objects and Actions</strong>
 </p>
 <p>
     <strong> </strong>
 </p>
 <p>
-    <strong>&nbsp;&nbsp;5.2.1. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.1. </strong>
     <strong>Administrator Login Interface</strong>
 </p>
 <p>
@@ -7343,22 +7355,22 @@ The company administrator sends feedback to user.                    <strong></s
 </p>
 </p>
 <p align="center">
-    <i>Figure 13: Admin Login Interface</i>
+    <i>Figure 25: Admin Login Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 13, Administrator Login interface for “Internship Management
+    &nbsp;&nbsp;As in figure 25, Administrator Login interface for “Internship Management
     System” includes two type input for email and password, checkbox for
     remember, and Login button. Admin types email and password and clicks Login
     button than the system checks on database system and if there is match
     credential than redirects to Admin Dashboard Interface.
 </p>
 
-<p align="center"><strong>26</strong></p>
+<p align="center"><strong>52</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.2.2. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.2. </strong>
     <strong>Admin Dashboard Interface</strong>
 </p>
 <p>
@@ -7380,20 +7392,20 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 14: Admin Dashboard Interface</i>
+    <i>Figure 26: Admin Dashboard Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 14, Administrator can manage whole web application that manage
+    &nbsp;&nbsp;As in figure 26, Administrator can manage whole web application that manage
     complete company section like add, remove, edit Company’s information.
     Administrator can view the user’s applications for each company.
 </p>
 
-<p align="center"><strong>27</strong></p>
+<p align="center"><strong>53</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.2.3. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.3. </strong>
     <strong>Admin Add Company Interface</strong>
 </p>
 <p>
@@ -7415,21 +7427,21 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 15: Admin Add Company Interface</i>
+    <i>Figure 27: Admin Add Company Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 15, administrator clicks the “Add” button. Than in new page,
+    &nbsp;&nbsp;As in figure 27, administrator clicks the “Add” button. Than in new page,
     types about company name, company description, company website, location,
     city, phone number, uploads company’s logo, and clicks to the “Submit”
     button. After submits the system sends information to database system.
 </p>
 
-<p align="center"><strong>28</strong></p>
+<p align="center"><strong>54</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.2.4. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.4. </strong>
     <strong>Admin Remove Company Interface</strong>
 </p>
 <p>
@@ -7451,22 +7463,22 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 16: Admin Remove Company Interface</i>
+    <i>Figure 28: Admin Remove Company Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 16, system admin clicks the company list for see all company
+    &nbsp;&nbsp;As in figure 28, system admin clicks the company list for see all company
     list. Than returns to dashboard interface with company list. Admin selects
     the company and actions Delete button, than system ask to approve. After
     approves the system removes the company. Selected company marks as removed
     and removed from list.
 </p>
 
-<p align="center"><strong>29</strong></p>
+<p align="center"><strong>55</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.2.5. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.5. </strong>
     <strong>User Register Interface</strong>
 </p>
 <p>
@@ -7485,21 +7497,21 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 17: User Register Interface</i>
+    <i>Figure 29: User Register Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 17, there are necessary four input area that name, phone,
+    &nbsp;&nbsp;As in figure 29, there are necessary four input area that name, phone,
     email and password and there is one “Register” button. After guest fill in
     information and clicks “Register” button, becomes User and redirect to
     Login interface.
 </p>
 
-<p align="center"><strong>30</strong></p>
+<p align="center"><strong>56</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.2.6. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.6. </strong>
     <strong>User Login Interface</strong>
 </p>
 <p>
@@ -7518,20 +7530,20 @@ The company administrator sends feedback to user.                    <strong></s
     <strong></strong>
 </p>
 <p align="center">
-    <i>Figure 18: User Login Interface</i>
+    <i>Figure 30: User Login Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 18, user enters email address and password and clicks Login.
+    &nbsp;&nbsp;As in figure 30, user enters email address and password and clicks Login.
     After redirects to User Profile interface. If user do not have an account,
     can click “Sign Up” button and redirects Register interface.
 </p>
 
-<p align="center"><strong>31</strong></p>
+<p align="center"><strong>57</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.2.7. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.7. </strong>
     <strong>User Profile Interface</strong>
 </p>
 <p>
@@ -7553,10 +7565,10 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 19: User Profile Interface</i>
+    <i>Figure 31: User Profile Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 19, there are details that gender type, name, email, interview
+    &nbsp;&nbsp;As in figure 31, there are details that gender type, name, email, interview
     for resume, phone number and about. In addition, there is a hide option to
     hide number. User fills the information and clicks Update button. In left
     section, user can see the companies he/she searched before and favorite
@@ -7564,12 +7576,12 @@ The company administrator sends feedback to user.                    <strong></s
     company before.
 </p>
 
-<p align="center"><strong>32</strong></p>
+<p align="center"><strong>58</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.2.8. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.8. </strong>
     <strong> User Main Page Interface</strong>
 </p>
 <p>
@@ -7591,20 +7603,20 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 20: User Main Page Interface</i>
+    <i>Figure 32: User Main Page Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 20, after login user can perform following actions that,
+    &nbsp;&nbsp;As in figure 32, after login user can perform following actions that,
     search with keywords for company or select category for company, view
     company information.
 </p>
 
-<p align="center"><strong>33</strong></p>
+<p align="center"><strong>59</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.2.9. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.9. </strong>
     <strong>User Search/Select Company Interface</strong>
 </p>
 <p>
@@ -7626,10 +7638,10 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 21: User Search/Select Company Interface</i>
+    <i>Figure 33: User Search/Select Company Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 21, the user fills the criteria area or types keyword/s for
+    &nbsp;&nbsp;As in figure 33, the user fills the criteria area or types keyword/s for
     search. Than clicks search button or press “Enter” key. The system checks
     on database for checklist or keyword/s that entered than shows best match
     company list if there are matches. The user selects the company and he/she
@@ -7637,12 +7649,12 @@ The company administrator sends feedback to user.                    <strong></s
     to company information.
 </p>
 
-<p align="center"><strong>34</strong></p>
+<p align="center"><strong>60</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.2.10. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.10. </strong>
     <strong> Company Information Interface</strong>
 </p>
 <p>
@@ -7664,22 +7676,22 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 22: Company Information Interface</i>
+    <i>Figure 34: Company Information Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 22, user selects a company on shown list. Than the system,
+    &nbsp;&nbsp;As in figure 34, user selects a company on shown list. Than the system,
     request company’s information from database and then company information
     returns to interface than shows company information on user interface. User
     clicks the Apply button for interview than redirects to sets interview for
     the user.
 </p>
 
-<p align="center"><strong>35</strong></p>
+<p align="center"><strong>61</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.2.11. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.11. </strong>
     <strong> User Interview Interface</strong>
 </p>
 <p>
@@ -7701,22 +7713,22 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 23: User Interview Interface</i>
+    <i>Figure 35: User Interview Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 23, the user clicks Apply for according to interview type that
+    &nbsp;&nbsp;As in figure 35, the user clicks Apply for according to interview type that
     are assignment, quiz, coding etc. from selected company. The user fills the
     form about specialty area and upload resumes than user clicks Send message
     button. Finally, system sends the interview form to company administrator
     dashboard.
 </p>
 
-<p align="center"><strong>36</strong></p>
+<p align="center"><strong>62</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.2.12. </strong>
+    <strong>&nbsp;&nbsp;5.5.2.12. </strong>
     <strong> Company Administrator Dashboard Interface</strong>
 </p>
 <p>
@@ -7738,21 +7750,21 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 24: Company Administrator Dashboard Interface</i>
+    <i>Figure 36: Company Administrator Dashboard Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 24, Company administrator can manage whole company application
+    &nbsp;&nbsp;As in figure 36, Company administrator can manage whole company application
     that view the user’s applications for each company, can see and download
     the user’s interview report, can review and evaluate the interview reports
     and can approve the user’s report and send message to any user.
 </p>
 
-<p align="center"><strong>37</strong></p>
+<p align="center"><strong>63</strong></p>
 
 ***
 
 <p>
-    <strong>&nbsp;&nbsp;5.10.13.</strong>
+    <strong>&nbsp;&nbsp;5.5.2.13.</strong>
     <strong> Company Administrator Check/Feedback Interface</strong>
 </p>
 <p>
@@ -7774,10 +7786,10 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 <p align="center">
-    <i>Figure 25: Company Administrator Check/Feedback Interface</i>
+    <i>Figure 37: Company Administrator Check/Feedback Interface</i>
 </p>
 <p>
-    &nbsp;&nbsp;As in figure 25, the company administrator views interview reports from
+    &nbsp;&nbsp;As in figure 37, the company administrator views interview reports from
     user list and downloads one of the student’s report. After than when
     company administrator completed review and evaluate, can approval or reject
     the interview reports. After all this time, the company administrator sends
@@ -7785,7 +7797,7 @@ The company administrator sends feedback to user.                    <strong></s
     to user profile interface.
 </p>
 
-<p align="center"><strong>38</strong></p>
+<p align="center"><strong>64</strong></p>
 
 ***
 
