@@ -4,7 +4,7 @@
 FACULTY OF ENGINEERING<br>
 COMPUTER ENGINEERING DEPARTMENT<br>
 <br>Project Report<br>
-v.1.2
+v.1.3
 <br><br>
 CENG407<br>
 </b>
@@ -271,7 +271,7 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
 <p>
     <strong>
         7.
-        Conclusion........................................................................................................................................65
+        Conclusion........................................................................................................................................90
     </strong>
     <strong>
         <br/>
@@ -280,13 +280,13 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
 <p>
     <strong>
         8.
-        Acknowledgement............................................................................................................................65
+        Acknowledgement............................................................................................................................90
     </strong>
 </p>
 <p>
     <strong>
         9.
-        References.........................................................................................................................................66
+        References.........................................................................................................................................91
     </strong>
 </p>    
 
@@ -534,13 +534,13 @@ In the case of stable marriage problem exponential number can be solution. Using
     <strong>Scope of Project</strong>
 </p>
 <p>
-    &nbsp;&nbsp;&nbsp;Internship Management System project is a very useful web application [3]
+    &nbsp;&nbsp;&nbsp;Internship Management System project is a very useful web application [8]
     for education industry. It stores information of all the students and
     internship company record. Based on Wen application system is categorized
     according to various streams. Various internship companies access the
     information of students, also students provide their information and can
     update it. Student profiles including enhanced CV with online test scores.
-    Companies post available vacancies and internships, online interview [5]
+    Companies post available vacancies and internships, online interview [9]
     with candidates, score candidates. Semi-automatic assignment of candidates
     (students) with the available position with the best match. Students
     chooses the part they want to do for the internship, also the system will
@@ -633,7 +633,7 @@ In the case of stable marriage problem exponential number can be solution. Using
             </td>
             <td width="302" valign="top">
                 <p>
-                    An organized collection of data [1].
+                    An organized collection of data [6].
                 </p>
             </td>
         </tr>
@@ -1487,7 +1487,7 @@ In the case of stable marriage problem exponential number can be solution. Using
             <td width="317" valign="top">
                 <p>
                     The Internship Management System will online as a web
-                    application [4].
+                    application [7].
                 </p>
             </td>
         </tr>
@@ -7803,7 +7803,7 @@ The company administrator sends feedback to user.                    <strong></s
 
 <div>
     <h1>
-        6. Test Design Specifications and Test Cases
+        6. Test Plan, Test Design Specifications and Test Cases
     </h1>
     <h2>
         <a name="Intro">6.1 Introduction </a>
@@ -7953,7 +7953,7 @@ The company administrator sends feedback to user.                    <strong></s
         document.
     </p>
 
-<p align="center"><strong>39</strong></p>
+<p align="center"><strong>65</strong></p>
 
 ***
 <p>
@@ -7967,7 +7967,7 @@ The company administrator sends feedback to user.                    <strong></s
         testing of these requirements will also occur in this document.
     </p>
     <h2>
-        6.2.3 System Administrator Interface (SAI)
+        <a name="">6.2.3 System Administrator Interface (SAI)</a>
     </h2>
     <p>
         This part includes test cases and test plan of System Administrator
@@ -7980,7 +7980,6 @@ The company administrator sends feedback to user.                    <strong></s
         <a name="_Toc442966180">6.3. ITEM PASS/FAIL CRITERIA</a>
     </h1>
     <h2>
-        <a name="_Toc442966181"></a>
         <a name="_Toc262223609">6.3.1 Exit Criteria</a>
     </h2>
     <ul>
@@ -8011,7 +8010,7 @@ The company administrator sends feedback to user.                    <strong></s
 </strong>
 </p>
 
-<p align="center"><strong>40</strong></p>
+<p align="center"><strong>66</strong></p>
 
 ***
 
@@ -8077,7 +8076,7 @@ The company administrator sends feedback to user.                    <strong></s
     confirmation for company.
 </p>
 
-<p align="center"><strong>41</strong></p>
+<p align="center"><strong>67</strong></p>
 
 ***
 
@@ -8301,7 +8300,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>42</strong></p>
+<p align="center"><strong>68</strong></p>
 
 ***
 
@@ -8594,7 +8593,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>43</strong></p>
+<p align="center"><strong>69</strong></p>
 
 ***
 
@@ -8634,7 +8633,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>44</strong></p>
+<p align="center"><strong>70</strong></p>
 
 ***
 
@@ -8890,7 +8889,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>45</strong></p>
+<p align="center"><strong>71</strong></p>
 
 ***
 
@@ -9153,7 +9152,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>47</strong></p>
+<p align="center"><strong>72</strong></p>
 
 ***
 
@@ -9312,7 +9311,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>48</strong></p>
+<p align="center"><strong>73</strong></p>
 
 ***
 
@@ -9472,7 +9471,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>49</strong></p>
+<p align="center"><strong>74</strong></p>
 
 ***
 
@@ -9626,7 +9625,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>50</strong></p>
+<p align="center"><strong>75</strong></p>
 
 ***
 
@@ -9777,7 +9776,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>51</strong></p>
+<p align="center"><strong>76</strong></p>
 
 ***
 
@@ -9923,7 +9922,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>52</strong></p>
+<p align="center"><strong>77</strong></p>
 
 ***
 
@@ -10076,7 +10075,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>53</strong></p>
+<p align="center"><strong>78</strong></p>
 
 ***
 
@@ -10380,7 +10379,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>54</strong></p>
+<p align="center"><strong>79</strong></p>
 
 ***
 
@@ -10677,7 +10676,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>55</strong></p>
+<p align="center"><strong>80</strong></p>
 
 ***
 
@@ -10841,7 +10840,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>56</strong></p>
+<p align="center"><strong>81</strong></p>
 
 ***
 
@@ -11138,7 +11137,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>57</strong></p>
+<p align="center"><strong>82</strong></p>
 
 ***
 
@@ -11440,7 +11439,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>58</strong></p>
+<p align="center"><strong>83</strong></p>
 
 ***
 
@@ -11749,7 +11748,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>59</strong></p>
+<p align="center"><strong>84</strong></p>
 
 ***
 
@@ -12041,7 +12040,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>60</strong></p>
+<p align="center"><strong>85</strong></p>
 
 ***
 
@@ -12198,7 +12197,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>61</strong></p>
+<p align="center"><strong>86</strong></p>
 
 ***
 
@@ -12501,7 +12500,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>62</strong></p>
+<p align="center"><strong>87</strong></p>
 
 ***
 
@@ -12662,7 +12661,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>63</strong></p>
+<p align="center"><strong>88</strong></p>
 
 ***
 
@@ -12817,7 +12816,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>64</strong></p>
+<p align="center"><strong>89</strong></p>
 
 ***
 
@@ -12850,4 +12849,44 @@ The company administrator sends feedback to user.                    <strong></s
     preparing this statements and his support kept us on the track.
 </p>
 
-<p align="center"><strong>65</strong></p>
+<p align="center"><strong>90</strong></p>
+
+<p>
+	<strong>9.</strong>
+	<strong>References</strong>
+
+</p>
+<p>
+[1] Burkard, R. E., &amp; Çela, E. (1998). <em>Linear assignment problems and extensions</em>. Graz: Universität
+    Graz/Technische Universität Graz. SFB F003 - Optimierung und Kontrolle.
+</p>
+<p>
+    [2] Kakasevski, G., Mihajlov, M., Arsenovski, S., Chungurski, S., (2008).
+Evaluating usability in learning management system moodle.  <em>Information Technology Interfaces.</em>
+</p>
+<p>
+    [3] Manne, F., Mjelde, M., Pilard, L. and Tixeuil, S. (2009). A new
+self-stabilizing maximal matching algorithm.    <em>Theoretical Computer Science</em>, 410(14), pp.1336-1345.
+</p>
+<p>
+[4] Scott, S. (2005).   <em>A study of stable marriage problems with ties</em>.<em></em>
+</p>
+<p>
+[5] Irving, W, R., (1990). Stable marriage and indifference.    <em>Discrete Applied Mathematics, </em>pp.261-272.
+</p>
+<p>
+[6] Silberschatz, A., Korth, H. F., &amp; Sudarshan, S. (2011).    <em>Database system concepts</em>. New York: McGraw-Hill.
+</p>
+<p>
+ [2]. Fairclot, J. (2017). Penetration Tester’s Open Soruce Toolkit (Fourth Edition). <em>Chapter 5 - Web applications and services. </em>pp. 179-214.
+</p>
+<p>
+    [8]. Sturm, R., Pollard, C., Craig, J. (2017). Application Performence
+Management (APM) in the Digital Enterprise.    <em> Chapter 7 – Managing Web-Based Applications. </em>pp. 83-93.
+</p>
+<p>
+    [9]. Salmons, J. (2012). <em>Cases in online interview research</em>.
+    Thousand Oaks, CA: SAGE.
+</p>
+
+<p align="center"><strong>91</strong></p>
