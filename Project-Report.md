@@ -23,14 +23,6 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
 <p>
     <strong>Table of Content</strong>
 </p>
-
-<p>
-    <strong>
-        List of
-        Figures.......................................................................................................................................
-        4
-    </strong>
-</p>
 <p>
     <strong>
         Abstract.................................................................................................................................................
@@ -98,6 +90,9 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
     Used...................................................................................................................
     10
 </p>
+
+<p align="center"><strong>2</strong></p>
+
 <p>
     <strong>
         4. Software Requirements
@@ -198,7 +193,7 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
     Diagram...............................................................................................................40
 </p>
 
-<p align="center"><strong>2</strong></p>
+<p align="center"><strong>3</strong></p>
 
 ***
 
@@ -271,7 +266,7 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
 <p>
     <strong>
         7.
-        Conclusion........................................................................................................................................90
+        Conclusion........................................................................................................................................91
     </strong>
     <strong>
         <br/>
@@ -280,26 +275,17 @@ Advisor:<i>Assoc. Prof. Reza ZARE HASSANPOUR</i>
 <p>
     <strong>
         8.
-        Acknowledgement............................................................................................................................90
+        Acknowledgement............................................................................................................................91
     </strong>
 </p>
 <p>
     <strong>
         9.
-        References.........................................................................................................................................91
+        References.........................................................................................................................................92
     </strong>
 </p>    
 
-<p>
-    <strong>List of Figures</strong>
-</p>
-<p>
-    Figures 1: Conceptive
-    Solution.......................................................................................................................
-    7
-</p>
-
-<p align="center"><strong>3</strong></p>
+<p align="center"><strong>4</strong></p>
 
 ***
 
@@ -1112,15 +1098,6 @@ In the case of stable marriage problem exponential number can be solution. Using
 </p>
 
 <p align="center"><strong>19</strong></p>
-
-***
-
-<p>
-    <strong></strong>
-</p>
-<p>
-    <strong></strong>
-</p>
 
 ***
 
@@ -9048,7 +9025,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>46</strong></p>
+<p align="center"><strong>72</strong></p>
 
 ***
 
@@ -9152,7 +9129,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>72</strong></p>
+<p align="center"><strong>73<strong></p>
 
 ***
 
@@ -9311,7 +9288,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>73</strong></p>
+<p align="center"><strong>74</strong></p>
 
 ***
 
@@ -9471,7 +9448,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>74</strong></p>
+<p align="center"><strong>75</strong></p>
 
 ***
 
@@ -9625,7 +9602,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>75</strong></p>
+<p align="center"><strong>76</strong></p>
 
 ***
 
@@ -9776,7 +9753,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>76</strong></p>
+<p align="center"><strong>77</strong></p>
 
 ***
 
@@ -9922,7 +9899,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>77</strong></p>
+<p align="center"><strong>78</strong></p>
 
 ***
 
@@ -10075,7 +10052,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>78</strong></p>
+<p align="center"><strong>79</strong></p>
 
 ***
 
@@ -10379,7 +10356,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>79</strong></p>
+<p align="center"><strong>80</strong></p>
 
 ***
 
@@ -10676,7 +10653,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>80</strong></p>
+<p align="center"><strong>81</strong></p>
 
 ***
 
@@ -10840,7 +10817,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>81</strong></p>
+<p align="center"><strong>82</strong></p>
 
 ***
 
@@ -11137,7 +11114,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>82</strong></p>
+<p align="center"><strong>83</strong></p>
 
 ***
 
@@ -11439,7 +11416,7 @@ The company administrator sends feedback to user.                    <strong></s
     </tbody>
 </table>
 
-<p align="center"><strong>83</strong></p>
+<p align="center"><strong>84</strong></p>
 
 ***
 
@@ -11748,7 +11725,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>84</strong></p>
+<p align="center"><strong>85</strong></p>
 
 ***
 
@@ -12040,7 +12017,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>85</strong></p>
+<p align="center"><strong>86</strong></p>
 
 ***
 
@@ -12197,7 +12174,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>86</strong></p>
+<p align="center"><strong>87</strong></p>
 
 ***
 
@@ -12500,7 +12477,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>87</strong></p>
+<p align="center"><strong>88</strong></p>
 
 ***
 
@@ -12661,7 +12638,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>88</strong></p>
+<p align="center"><strong>89</strong></p>
 
 ***
 
@@ -12816,7 +12793,7 @@ The company administrator sends feedback to user.                    <strong></s
     <strong> </strong>
 </p>
 
-<p align="center"><strong>89</strong></p>
+<p align="center"><strong>90</strong></p>
 
 ***
 
@@ -12849,7 +12826,9 @@ The company administrator sends feedback to user.                    <strong></s
     preparing this statements and his support kept us on the track.
 </p>
 
-<p align="center"><strong>90</strong></p>
+<p align="center"><strong>91</strong></p>
+
+***
 
 <p>
 	<strong>9.</strong>
@@ -12889,4 +12868,6 @@ Management (APM) in the Digital Enterprise.    <em> Chapter 7 – Managing Web-B
     Thousand Oaks, CA: SAGE.
 </p>
 
-<p align="center"><strong>91</strong></p>
+<p align="center"><strong>92</strong></p>
+
+***
