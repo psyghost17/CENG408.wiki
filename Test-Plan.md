@@ -61,7 +61,7 @@
         <em>201111047</em>
     </p>
     <p align="center">
-        Advisor: <em>Yrd. Doç. Dr. Reza ZARE HASSANPOUR</em>
+        Advisor: <em>Assoc. Prof. Reza ZARE HASSANPOUR</em>
     </p>
 </p>
 
