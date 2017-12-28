@@ -18,7 +18,7 @@
 	<strong>User Guide</strong>
 </p>
 <p align="center">
-	<strong>v1.0</strong>
+	<strong>v1.1</strong>
 </p>
 <p align="center">
 	<strong> </strong>
@@ -27,13 +27,13 @@
 	<strong> </strong>
 </p>
 <p align="center">
-	<strong>CENG 407</strong>
+	<strong>CENG 408</strong>
 </p>
 <p align="center">
 	<strong></strong>
 </p>
 <p align="center">
-	Innovative System Design and Development I
+	Innovative System Design and Development II
 </p>
 <p align="center">
 	<strong>Internship Management System</strong>
